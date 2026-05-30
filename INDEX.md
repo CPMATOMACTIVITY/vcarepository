@@ -34,7 +34,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/research-hypothesis.md` — PGS research hypotheses. Status: Register / not Freeze.
 - `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze.
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze.
-- `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Individual character entries require separate audit.
+- `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
 
 ### RFCs
 
@@ -43,6 +43,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `rfcs/RFC-20260531-runtime-registry.md` — Runtime Registry RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-anchor-registry.md` — Anchor Registry RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-character-registry.md` — Character Registry RFC. Status: Candidate; audited to Register framework only.
+- `rfcs/RFC-20260531-alice-character-candidate.md` — Alice Character Candidate RFC. Status: Candidate; audited to Register.
 
 ### Audits
 
@@ -53,6 +54,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-runtime-registry-audit.md` — Runtime registry audit.
 - `audits/2026-05-31-anchor-registry-audit.md` — Anchor registry audit.
 - `audits/2026-05-31-character-registry-audit.md` — Character Registry audit.
+- `audits/2026-05-31-alice-character-candidate-audit.md` — Alice Character Candidate audit.
 
 ### Templates
 
@@ -100,6 +102,7 @@ Frozen baseline packages:
 - Runtime Registry
 - Anchor / Lock Registry
 - Character Registry framework
+- CHAR-ALICE-001｜Alice
 - Archive Policy
 
 ## Working Boundary
@@ -132,7 +135,7 @@ Individual character entries require separate Candidate / RFC and audit before r
 
 ## Next Recommended Work
 
-1. Create an Alice Character Candidate RFC before any character registration.
+1. Expand Alice dedicated Character DNA Anchor and Appearance Anchor records through RFC / Audit.
 2. Consider Archive Policy audit after first archive/supersession case.
 3. Sync GitHub records to Google Sheets using batch update only.
 4. Continue adding registry records only through Candidate → Audit → Register → Freeze.
