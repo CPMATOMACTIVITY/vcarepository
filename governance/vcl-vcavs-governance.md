@@ -51,7 +51,39 @@ Atlas / Alice may proactively propose new VCL codes or VCAVS package entries whe
 
 Proposal never means automatic registration.
 
-## 5. New VCL Candidate Requirements
+## 5. Batch Backfill Guideline
+
+Batch operations are allowed when multiple records belong to the same repository workstream, such as Core Production Knowledge Backfill.
+
+Batch operations may include:
+
+- multiple RFC creations
+- multiple audit records
+- multiple Register-level entries
+- one shared registry update
+- one shared INDEX update
+
+Batch operations must not:
+
+- silently mutate existing Freeze or Canon records
+- promote multiple items to Freeze without individual review
+- mix unrelated systems without clear scope
+- bypass RFC / Audit requirements
+
+Each item in a batch must still preserve its own:
+
+- ID
+- Name
+- Status
+- Definition
+- Boundary
+- Risk
+- Source RFC
+- Source Audit
+
+Freeze decisions must remain item-by-item, even when RFC / Audit / Register work is batched.
+
+## 6. New VCL Candidate Requirements
 
 A new VCL candidate must include:
 
@@ -68,7 +100,7 @@ A new VCL candidate must include:
 
 VCL additions must fit existing A/B/C/D/E/F/G/X categories, or trigger a new category audit.
 
-## 6. New VCAVS Candidate Requirements
+## 7. New VCAVS Candidate Requirements
 
 A new VCAVS candidate must include:
 
@@ -82,7 +114,7 @@ A new VCAVS candidate must include:
 
 VCAVS additions must include reproducible VCL Mapping and must not store long prompts.
 
-## 7. No Silent Mutation
+## 8. No Silent Mutation
 
 The following must never be changed without audit trail:
 
