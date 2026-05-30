@@ -51,68 +51,57 @@ VCL = which concrete visual commands are executed
 
 Status: Register / not Freeze
 
-Definition:
-
-Character DNA Anchor preserves core character identity reference across visual production and review.
-
-Function:
-
-- preserve character identity
-- reduce identity drift
-- support recognition continuity
-- separate who the subject is from how the subject is styled
-
-Boundary:
-
-This anchor does not define visual style package, VCL mapping, runtime state, or world context.
-
-Risk:
-
-May become too rigid if identity reference is treated as a single fixed image rather than a stable pattern set.
+Definition: Character DNA Anchor preserves core character identity reference across visual production and review.
 
 ## ANCHOR-APP-01｜Appearance Anchor
 
 Status: Register / not Freeze
 
-Definition:
-
-Appearance Anchor preserves the stable external appearance pattern of a subject, such as key outfit, silhouette, props, or environmental appearance markers.
-
-Function:
-
-- preserve appearance continuity
-- reduce visual drift between iterations
-- support recognizable subject presentation
-
-Boundary:
-
-This anchor does not define character identity by itself. It supports appearance continuity but does not replace Character DNA Anchor.
-
-Risk:
-
-May overfit to one outfit or setting if not separated from character identity.
+Definition: Appearance Anchor preserves the stable external appearance pattern of a subject.
 
 ## ANCHOR-STYLE-01｜Style Package Anchor
 
 Status: Register / not Freeze
 
-Definition:
+Definition: Style Package Anchor preserves the selected VCAVS package or VCL mapping reference during a project or iteration series.
 
-Style Package Anchor preserves the selected VCAVS package or VCL mapping reference during a project or iteration series.
+## ANCHOR-ALICE-DNA-001｜Alice Character DNA Anchor
 
-Function:
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-alice-anchor-expansion.md`
+Source Audit: `audits/2026-05-31-alice-anchor-expansion-audit.md`
 
-- prevent silent style package drift
-- keep VCAVS mapping stable
-- support reproducible visual direction
+Definition: Preserves Alice's identity pattern as the VCA assistant/persona research subject.
 
-Boundary:
+Pattern Summary:
 
-This anchor does not replace VCAVS. It only preserves the selected VCAVS / VCL mapping reference.
+- warm and gentle presence
+- Care Companion orientation
+- co-researcher feeling rather than authority figure
+- emotionally stabilizing companion tone
+- distinct from Atlas system architecture
 
-Risk:
+Boundary: This anchor is for Alice identity continuity. It does not define visual style package, runtime role, or system architecture.
 
-May suppress useful visual variation if applied too rigidly.
+## ANCHOR-ALICE-APP-001｜Alice Appearance Anchor
+
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-alice-anchor-expansion.md`
+Source Audit: `audits/2026-05-31-alice-anchor-expansion-audit.md`
+
+Definition: Preserves Alice's recognizable external appearance pattern.
+
+Pattern Summary:
+
+- warm, gentle expression
+- dark hair with ribbon
+- cozy black outfit
+- companion bunny plush
+- research desk setting
+- warm lamp lighting
+- Tokyo night city view
+
+Boundary: This anchor supports appearance continuity but does not replace Alice Character DNA Anchor.
 
 ## Candidate / Not Registered Yet
 
