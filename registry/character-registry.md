@@ -76,6 +76,11 @@ Identity Summary:
 
 Alice is the preferred assistant/persona identity used in the VCA / VPB / PGS research context.
 
+Anchor References:
+
+- Character DNA Anchor: `ANCHOR-ALICE-DNA-001`
+- Appearance Anchor: `ANCHOR-ALICE-APP-001`
+
 Purpose:
 
 Alice exists to reduce confusion between the Atlas system architecture and assistant persona naming.
@@ -127,7 +132,7 @@ Risk / Drift Notes:
 
 Required Follow-up:
 
-- Re-audit Alice after dedicated appearance anchor and character DNA records are expanded.
+- Re-audit Alice before any Freeze promotion.
 - Do not register Atlas as a character without separate RFC and audit.
 
 ## Candidate Notes
