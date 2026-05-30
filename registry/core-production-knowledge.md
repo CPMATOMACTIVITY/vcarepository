@@ -34,17 +34,6 @@ This is not intentional armor texture, textile weave, cultural ornament, creatur
 
 It should be identified only when the pattern is unwanted, not required by design or material logic, and increases visual noise or AI-feeling.
 
-Production Impact:
-
-- visual noise
-- reduced premium feeling
-- increased AI-feeling
-- commercial delivery risk
-
-Commercial Review Rule Candidate:
-
-If this artifact is clearly visible and affects the main subject or commercial surface quality, the output should be treated as a delivery-risk candidate.
-
 Related Research:
 
 - HF Research
@@ -52,13 +41,6 @@ Related Research:
 - Detail Hierarchy Truth Framework
 - Commercial Delivery Failure Rule
 - X5 Commercial Delivery Safety
-
-Required Follow-up:
-
-- Connect to Commercial Delivery Failure Rule.
-- Connect to Detail Hierarchy Truth Framework.
-- Connect to HF / HSD research after those entries are registered.
-- Conduct final Freeze review before promotion.
 
 ## FRAMEWORK-00001｜Detail Hierarchy Truth Framework
 
@@ -90,16 +72,6 @@ This framework is not minimalism, anti-detail theory, low-quality simplification
 
 It does not say fewer details are always better. It says detail must support subject priority, composition, material logic, and commercial readability.
 
-Failure Symptoms:
-
-- all areas having similar detail density
-- background competing with subject
-- decorative noise overpowering face or silhouette
-- fake micro-detail filling empty areas
-- texture density becoming the image focus
-- subject losing commercial readability
-- viewer attention becoming scattered
-
 Related Research:
 
 - Fish Scale Artifact
@@ -109,8 +81,74 @@ Related Research:
 - X5 Commercial Delivery Safety
 - Cinematic Focus Runtime
 
-Required Follow-up:
+## RULE-00001｜Commercial Delivery Failure Rule
 
-- Connect to HF / HSD research after those entries are registered.
-- Connect to Commercial Delivery Failure Rule.
-- Conduct final Freeze review before promotion.
+Status: Register / Freeze Candidate
+Source RFC: `rfcs/RFC-20260531-commercial-delivery-failure-rule.md`
+Source Audit: `audits/2026-05-31-commercial-delivery-failure-rule-audit.md`
+
+Definition:
+
+Commercial Delivery Failure Rule states that if an output cannot be delivered to a client or used commercially due to visible production risk, it must be treated as failed regardless of aesthetic strengths.
+
+Boundary:
+
+This rule is not an aesthetic preference rule and should not reject all imperfect research images. It applies when a defect creates delivery risk, client-facing risk, or commercial quality loss.
+
+Related Research:
+
+- Fish Scale Artifact
+- Detail Hierarchy Truth Framework
+- X5 Commercial Delivery Safety
+- Runtime Commercial Safety
+- AI Decontamination
+
+## RESEARCH-00001｜HSD Research
+
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-hsd-research.md`
+Source Audit: `audits/2026-05-31-hsd-research-audit.md`
+
+Definition:
+
+HSD Research studies how hierarchy and density settings affect visual stability, commercial appeal, and AI-feeling across outputs.
+
+Boundary:
+
+HSD is not a direct style package, not VCAVS, not VCL, and not a single universal setting. It is a production control concept that requires context-aware use.
+
+Related Research:
+
+- Detail Hierarchy Truth Framework
+- HF Research
+- Fish Scale Artifact
+- Commercial Delivery Failure Rule
+- Cinematic Focus Runtime
+
+## RESEARCH-00002｜HF Research
+
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-hf-research.md`
+Source Audit: `audits/2026-05-31-hf-research-audit.md`
+
+Definition:
+
+HF Research studies how high-frequency visual detail affects AI-feeling, material quality, commercial polish, and detail hierarchy.
+
+Boundary:
+
+HF is not anti-detail and not minimalism. It means high-frequency detail must be controlled according to material logic, visual priority, and commercial purpose.
+
+Related Research:
+
+- Detail Hierarchy Truth Framework
+- HSD Research
+- Fish Scale Artifact
+- Commercial Delivery Failure Rule
+- X5 Commercial Delivery Safety
+
+## Current Follow-up
+
+- Conduct final Freeze review for Freeze Candidate records individually.
+- Add structured test evidence for HSD and HF before any Freeze promotion.
+- Maintain item-by-item audit for future status changes.
