@@ -31,11 +31,15 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/vcl-registry-v0.1.md` — VCL Category Registry and Numbered Code Registry v0.1. Status: FREEZE baseline / not Canon.
 - `registry/vcavs-package-registry-v0.1.md` — VCAVS Package Registry v0.1. Status: FREEZE baseline / not Canon.
 - `registry/research-hypothesis.md` — PGS research hypotheses including Pattern Field, Observer Reconstruction, Presence Distribution, and related caution records. Status: Register / not Freeze.
+- `registry/runtime-registry.md` — Runtime registry for current task/state/context layer. Status: Register / not Freeze.
+- `registry/anchor-registry.md` — Anchor / Lock registry for stability references. Status: Register / not Freeze.
 
 ### RFCs
 
 - `rfcs/RFC-20260531-vpb-definition.md` — VPB Definition RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-pgs-definition.md` — PGS Definition RFC. Status: Candidate; audited to Register with research hypothesis separation.
+- `rfcs/RFC-20260531-runtime-registry.md` — Runtime Registry RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-anchor-registry.md` — Anchor Registry RFC. Status: Candidate; audited to Register.
 
 ### Audits
 
@@ -43,6 +47,8 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-vpb-definition-audit.md` — VPB definition audit. Status: PASS → Register recommended / not Freeze.
 - `audits/2026-05-31-pgs-definition-audit.md` — PGS definition audit. Status: PASS → Register recommended / research hypotheses separated / not Freeze.
 - `audits/2026-05-31-vpb-pgs-boundary-audit.md` — VPB / PGS boundary audit. Status: PASS → Boundary Register recommended / not Freeze.
+- `audits/2026-05-31-runtime-registry-audit.md` — Runtime registry audit. Status: PASS → Register recommended / not Freeze.
+- `audits/2026-05-31-anchor-registry-audit.md` — Anchor registry audit. Status: PASS → Register recommended / not Freeze.
 
 ### Templates
 
@@ -109,6 +115,34 @@ Frozen baseline packages:
 - VCAVS-00007｜Premium SSR Character Poster = C1 + C3 + C4 + D3 + X5
 - VCAVS-00008｜Healthy Sexy = B2 + B5 + E1 + F2 + G2 + X3
 
+## Register-Level Operational Layers
+
+### Runtime
+
+Runtime = current task / state / context layer.
+
+Status: Register / not Freeze.
+
+Registered entries:
+
+- RT-CS-01｜Commercial Safety Runtime
+- RT-DR-01｜Drift-resistant Runtime
+- RT-CF-01｜Cinematic Focus Runtime
+
+### Anchor / Lock
+
+Anchor = what must remain stable and protected from drift.
+
+Status: Register / not Freeze.
+
+Registered entries:
+
+- ANCHOR-CHAR-01｜Character DNA Anchor
+- ANCHOR-APP-01｜Appearance Anchor
+- ANCHOR-STYLE-01｜Style Package Anchor
+
+Note: In earlier VCA conversation language, these stability mechanisms were often called Lock. GitHub uses Anchor as the neutral file name while retaining Lock as an internal conceptual alias.
+
 ## Working Cross-System Boundary
 
 Status: Register / not Freeze.
@@ -164,11 +198,11 @@ Research hypotheses must not silently promote themselves into Freeze or Canon. P
 - VPB and PGS Register-level definitions
 - PGS research hypothesis separation
 - VPB / PGS boundary audit
+- Runtime registry
+- Anchor / Lock registry
 
 ### Partial / Needs Expansion
 
-- Runtime registry
-- Lock registry
 - Character registry
 - Archive policy
 - Google Sheets synchronization rows
@@ -176,8 +210,7 @@ Research hypotheses must not silently promote themselves into Freeze or Canon. P
 
 ## Next Recommended Work
 
-1. Create `registry/runtime-registry.md` after audit.
-2. Create `registry/lock-registry.md` after audit.
-3. Create `governance/archive-policy.md`.
-4. Sync GitHub records to Google Sheets using batch update only.
-5. Continue adding registry records only through Candidate → Audit → Register → Freeze.
+1. Create `governance/archive-policy.md`.
+2. Create Character Registry RFC before any character records.
+3. Sync GitHub records to Google Sheets using batch update only.
+4. Continue adding registry records only through Candidate → Audit → Register → Freeze.
