@@ -35,6 +35,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze.
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze.
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
+- `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes ARTIFACT-00001｜Fish Scale Artifact as Register / Freeze Candidate.
 
 ### RFCs
 
@@ -44,6 +45,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `rfcs/RFC-20260531-anchor-registry.md` — Anchor Registry RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-character-registry.md` — Character Registry RFC. Status: Candidate; audited to Register framework only.
 - `rfcs/RFC-20260531-alice-character-candidate.md` — Alice Character Candidate RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-fish-scale-artifact.md` — Fish Scale Artifact RFC. Status: Candidate; audited to Register / Freeze Candidate.
 
 ### Audits
 
@@ -55,6 +57,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-anchor-registry-audit.md` — Anchor registry audit.
 - `audits/2026-05-31-character-registry-audit.md` — Character Registry audit.
 - `audits/2026-05-31-alice-character-candidate-audit.md` — Alice Character Candidate audit.
+- `audits/2026-05-31-fish-scale-artifact-audit.md` — Fish Scale Artifact audit.
 
 ### Templates
 
@@ -104,6 +107,11 @@ Frozen baseline packages:
 - Character Registry framework
 - CHAR-ALICE-001｜Alice
 - Archive Policy
+- ARTIFACT-00001｜Fish Scale Artifact
+
+## Freeze Candidate Records
+
+- ARTIFACT-00001｜Fish Scale Artifact
 
 ## Working Boundary
 
@@ -135,7 +143,8 @@ Individual character entries require separate Candidate / RFC and audit before r
 
 ## Next Recommended Work
 
-1. Expand Alice dedicated Character DNA Anchor and Appearance Anchor records through RFC / Audit.
-2. Consider Archive Policy audit after first archive/supersession case.
-3. Sync GitHub records to Google Sheets using batch update only.
-4. Continue adding registry records only through Candidate → Audit → Register → Freeze.
+1. Create RFC for Detail Hierarchy Truth Framework.
+2. Create RFC for Commercial Delivery Failure Rule.
+3. Create RFC for HSD Research.
+4. Create RFC for HF Research.
+5. Sync GitHub records to Google Sheets using batch update only.
