@@ -115,6 +115,86 @@ Risk:
 
 May reduce detail too much if applied without subject or commercial needs.
 
+## RT-PD-01｜Paper Doll Runtime
+
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-paper-doll-runtime.md`
+Source Audit: `audits/2026-05-31-paper-doll-runtime-audit.md`
+
+Definition:
+
+Paper Doll Runtime is a task/context layer for generating and reviewing modular character assets with clear separations between body base, outfit pieces, overlays, and replaceable components.
+
+Function:
+
+- modular outfit construction
+- front-facing asset consistency
+- separation of body, clothing, and overlay layers
+- reusable character asset logic
+- review of part boundaries and visual compatibility
+
+Boundary:
+
+This runtime is not a VCAVS package, VCL code, character identity anchor, fixed outfit design, or final sprite sheet specification.
+
+Risk:
+
+May over-constrain character pose or reduce cinematic expression if used outside asset-sheet contexts.
+
+## RT-LS-01｜Long Skirt Runtime
+
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-long-skirt-runtime.md`
+Source Audit: `audits/2026-05-31-long-skirt-runtime-audit.md`
+
+Definition:
+
+Long Skirt Runtime is a task/context layer for generating and reviewing long skirt assets with attention to volume, silhouette, fabric fall, leg concealment, and asset-layer compatibility.
+
+Function:
+
+- long skirt silhouette control
+- fabric fall and volume review
+- leg / body relationship checks
+- front-facing paper-doll compatibility
+- separation between skirt layer and body base
+- avoidance of shape collapse or unreadable lower-body structure
+
+Boundary:
+
+This runtime is not a fashion style, VCAVS package, VCL code, fixed skirt design, or character identity anchor.
+
+Risk:
+
+May hide leg structure too much or create unclear lower-body silhouette.
+
+## RT-SH-01｜Shoe Runtime
+
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-shoe-runtime.md`
+Source Audit: `audits/2026-05-31-shoe-runtime-audit.md`
+
+Definition:
+
+Shoe Runtime is a task/context layer for generating and reviewing shoes as character asset components, with attention to pair consistency, direction, scale, contact, and attachment to the body.
+
+Function:
+
+- left/right shoe consistency
+- foot orientation review
+- ground contact checks
+- scale consistency
+- compatibility with skirt / pants / body base
+- avoidance of floating shoes or unclear ankle connection
+
+Boundary:
+
+This runtime is not a footwear style, VCAVS package, VCL code, character identity anchor, or fixed shoe design.
+
+Risk:
+
+May over-focus on front-view asset logic or become too rigid for dynamic poses.
+
 ## Candidate / Not Registered Yet
 
 The following runtime concepts require separate audit before registration:
