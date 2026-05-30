@@ -59,3 +59,58 @@ Required Follow-up:
 - Connect to Detail Hierarchy Truth Framework.
 - Connect to HF / HSD research after those entries are registered.
 - Conduct final Freeze review before promotion.
+
+## FRAMEWORK-00001｜Detail Hierarchy Truth Framework
+
+Status: Register / Freeze Candidate
+Source RFC: `rfcs/RFC-20260531-detail-hierarchy-truth-framework.md`
+Source Audit: `audits/2026-05-31-detail-hierarchy-truth-framework-audit.md`
+
+Definition:
+
+Detail Hierarchy Truth Framework states that premium visual quality is not equal to total detail amount. Premium visual quality comes from controlled detail hierarchy.
+
+Core Principle:
+
+```text
+Primary subject
+↓
+Secondary subject
+↓
+Supporting props / costume
+↓
+Background
+↓
+Atmosphere / negative space
+```
+
+Boundary:
+
+This framework is not minimalism, anti-detail theory, low-quality simplification, anti-realism, or anti-ornament.
+
+It does not say fewer details are always better. It says detail must support subject priority, composition, material logic, and commercial readability.
+
+Failure Symptoms:
+
+- all areas having similar detail density
+- background competing with subject
+- decorative noise overpowering face or silhouette
+- fake micro-detail filling empty areas
+- texture density becoming the image focus
+- subject losing commercial readability
+- viewer attention becoming scattered
+
+Related Research:
+
+- Fish Scale Artifact
+- HF Research
+- HSD Research
+- Commercial Delivery Failure Rule
+- X5 Commercial Delivery Safety
+- Cinematic Focus Runtime
+
+Required Follow-up:
+
+- Connect to HF / HSD research after those entries are registered.
+- Connect to Commercial Delivery Failure Rule.
+- Conduct final Freeze review before promotion.
