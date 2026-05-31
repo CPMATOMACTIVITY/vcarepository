@@ -101,6 +101,12 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `reviews/2026-05-31-independent-comparative-generation-freeze-review.md` — ICG Freeze Review. Decision: Freeze.
 - `reviews/2026-05-31-shared-composition-collapse-prevention-freeze-review.md` — SCC Freeze Review. Decision: Freeze.
 
+### Tests
+
+- `tests/2026-05-31-latent-pollution-structured-test-plan.md` — Latent Pollution structured test plan.
+- `tests/2026-05-31-replacement-workflow-structured-test-plan.md` — Replacement Workflow structured test plan.
+- `tests/runs/2026-05-31-lp04-face-similarity-drift-run01.md` — LP-04 historical baseline test run.
+
 ### Templates
 
 - `templates/rfc-template.md` — RFC template.
@@ -177,6 +183,12 @@ Frozen baseline packages:
 - RT-LS-01｜Long Skirt Runtime
 - RT-SH-01｜Shoe Runtime
 
+## Test Records
+
+- TESTPLAN-20260531-LP-001｜Latent Pollution Structured Test Plan
+- TESTPLAN-20260531-RW-001｜Replacement Workflow Structured Test Plan
+- RUN-20260531-LP04-001｜Face Similarity Drift Historical Baseline
+
 ## Freeze Candidate Records
 
 None currently pending after 2026-05-31 Validation Protocol Freeze Reviews.
@@ -217,5 +229,7 @@ Freeze Review must use `templates/freeze-review-template.md` and must remain ite
 
 ## Next Recommended Work
 
-1. Latent Pollution / Replacement Workflow structured test records.
-2. Google Sheets sync remains paused until write stability improves.
+1. Execute controlled LP-04 Multi-character Face Diversity Test.
+2. Execute LP-03 Texture DNA Contamination Test.
+3. Execute RW-03 Composition Inheritance Check.
+4. Google Sheets sync remains paused until write stability improves.
