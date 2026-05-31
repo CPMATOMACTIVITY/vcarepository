@@ -132,6 +132,86 @@ Risk:
 
 Premature scoring may create false authority and degrade research integrity.
 
+## RH-PGS-00007｜AI-feeling Research
+
+Status: Research Hypothesis / Register
+Source RFC: `rfcs/RFC-20260531-ai-feeling-research.md`
+Source Audit: `audits/2026-05-31-ai-feeling-research-audit.md`
+
+Definition:
+
+AI-feeling may arise from failures in presence reconstruction, human-art pattern deviation, visual artifact noise, or unstable pattern coherence.
+
+Notes:
+
+- AI-feeling is not simply anime style, digital art, high polish, stylization, or imperfection.
+- It should be evaluated as observer perception rather than a fixed object property.
+- It may connect PGS perception research with VCA production risk review.
+
+Risk:
+
+May become too vague if not tied to observable failure signals.
+
+## TEST-PGS-00001｜Observer Swap Test
+
+Status: Validation Method / Register
+Source RFC: `rfcs/RFC-20260531-observer-swap-test.md`
+Source Audit: `audits/2026-05-31-observer-swap-test-audit.md`
+
+Definition:
+
+Observer Swap Test compares how different observers reconstruct presence from the same external pattern case.
+
+Notes:
+
+- This is not direct presence scoring.
+- It tests observer-dependent reconstruction behavior.
+- It should compare reconstruction rate, depth, consistency, emotional response, memory association, and cultural / personal pattern activation.
+
+Risk:
+
+Requires clear observer grouping and must not become diagnostic or personal labeling.
+
+## TEST-PGS-00002｜Internal Field Separation Test
+
+Status: Validation Method / Register
+Source RFC: `rfcs/RFC-20260531-internal-field-separation-test.md`
+Source Audit: `audits/2026-05-31-internal-field-separation-test-audit.md`
+
+Definition:
+
+Internal Field Separation Test is a validation method for separating and comparing internal pattern contributors during observer reconstruction.
+
+Notes:
+
+- It does not prove that internal fields are objectively separate mechanisms.
+- It tests whether the separation is useful, observable, and predictive.
+- Candidate internal fields include memory, experience, cultural memory, symbolic memory, and personal history.
+
+Risk:
+
+May create false precision if categories are not actually separable.
+
+## CASE-PGS-00001｜Heartbeat Case
+
+Status: Research Case / Register
+Source RFC: `rfcs/RFC-20260531-heartbeat-case.md`
+Source Audit: `audits/2026-05-31-heartbeat-case-audit.md`
+
+Definition:
+
+Heartbeat Case studies temporal pattern exposure as an early candidate contributor to internal pattern formation and later presence reconstruction.
+
+Notes:
+
+- Temporal Pattern may be one of the earliest human pattern exposures.
+- Familiarity remains a candidate mechanism and should not be frozen without testing.
+- This case supports investigating rhythm, repetition, and temporal familiarity.
+
+Risk:
+
+Should not be treated as a validated universal mechanism or biological determinism.
+
 ## Current Promotion Boundary
 
 None of the above are Freeze or Canon.
