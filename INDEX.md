@@ -35,7 +35,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze. Includes RT-PD-01, RT-LS-01, RT-SH-01.
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze.
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
-- `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes Fish Scale, Detail Hierarchy, Commercial Delivery, HSD, and HF records.
+- `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes Fish Scale, Detail Hierarchy, Commercial Delivery, HSD, HF, and Character Lock records.
 
 ### RFCs
 
@@ -53,6 +53,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `rfcs/RFC-20260531-paper-doll-runtime.md` — Paper Doll Runtime RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-long-skirt-runtime.md` — Long Skirt Runtime RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-shoe-runtime.md` — Shoe Runtime RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-character-lock-research.md` — Character Lock Research RFC. Status: Candidate; audited to Register.
 
 ### Audits
 
@@ -72,6 +73,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-paper-doll-runtime-audit.md` — Paper Doll Runtime audit.
 - `audits/2026-05-31-long-skirt-runtime-audit.md` — Long Skirt Runtime audit.
 - `audits/2026-05-31-shoe-runtime-audit.md` — Shoe Runtime audit.
+- `audits/2026-05-31-character-lock-research-audit.md` — Character Lock Research audit.
 
 ### Templates
 
@@ -126,6 +128,7 @@ Frozen baseline packages:
 - RULE-00001｜Commercial Delivery Failure Rule
 - RESEARCH-00001｜HSD Research
 - RESEARCH-00002｜HF Research
+- RESEARCH-CHAR-00001｜Character Lock Research
 - RT-PD-01｜Paper Doll Runtime
 - RT-LS-01｜Long Skirt Runtime
 - RT-SH-01｜Shoe Runtime
@@ -168,7 +171,7 @@ Batch operations are allowed only when each item keeps its own ID, status, RFC, 
 
 ## Next Recommended Work
 
-1. Batch 04｜Character Lock Research.
-2. PGS Deep Backfill.
-3. Google Sheets sync using batch update only.
-4. Freeze Review for Fish Scale / Detail Hierarchy / Commercial Delivery after dedicated review.
+1. PGS Deep Backfill.
+2. Google Sheets sync using batch update only.
+3. Freeze Review for Fish Scale / Detail Hierarchy / Commercial Delivery after dedicated review.
+4. Latent Pollution / Replacement Workflow records.
