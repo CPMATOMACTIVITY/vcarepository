@@ -38,6 +38,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze.
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
 - `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes frozen Fish Scale, Detail Hierarchy, Commercial Delivery, plus HSD, HF, Character Lock, Latent Pollution, and Replacement Workflow records.
+- `registry/validation-protocols.md` — Validation Protocols Registry. Includes VCA Test Case Protocol, ICG, and SCC. Status: Register / Freeze Candidate.
 
 ### RFCs
 
@@ -62,6 +63,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `rfcs/RFC-20260531-heartbeat-case.md` — Heartbeat Case RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-latent-pollution-research.md` — Latent Pollution Research RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-replacement-workflow-research.md` — Replacement Workflow Research RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-vca-test-case-protocol.md` — VCA Test Case Protocol / ICG / SCC RFC. Status: Candidate; audited to Register / Freeze Candidate.
 
 ### Audits
 
@@ -88,6 +90,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-heartbeat-case-audit.md` — Heartbeat Case audit.
 - `audits/2026-05-31-latent-pollution-research-audit.md` — Latent Pollution Research audit.
 - `audits/2026-05-31-replacement-workflow-research-audit.md` — Replacement Workflow Research audit.
+- `audits/2026-05-31-vca-test-case-protocol-audit.md` — VCA Test Case Protocol / ICG / SCC audit.
 
 ### Freeze Reviews
 
@@ -164,10 +167,15 @@ Frozen baseline packages:
 - RT-PD-01｜Paper Doll Runtime
 - RT-LS-01｜Long Skirt Runtime
 - RT-SH-01｜Shoe Runtime
+- PROTOCOL-00001｜VCA Test Case Protocol
+- METHOD-00001｜Independent Comparative Generation
+- GUARD-00001｜Shared Composition Collapse Prevention
 
 ## Freeze Candidate Records
 
-None currently pending after 2026-05-31 Core Production Knowledge Freeze Reviews.
+- PROTOCOL-00001｜VCA Test Case Protocol
+- METHOD-00001｜Independent Comparative Generation
+- GUARD-00001｜Shared Composition Collapse Prevention
 
 ## Working Boundary
 
@@ -205,6 +213,6 @@ Freeze Review must use `templates/freeze-review-template.md` and must remain ite
 
 ## Next Recommended Work
 
-1. VCA Test Case Protocol / ICG / SCC backfill.
+1. Freeze Review for VCA Test Case Protocol / ICG / SCC.
 2. Latent Pollution / Replacement Workflow structured test records.
 3. Google Sheets sync remains paused until write stability improves.
