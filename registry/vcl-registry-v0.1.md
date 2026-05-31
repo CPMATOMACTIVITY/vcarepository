@@ -27,6 +27,17 @@ Governance:
 - Numbered codes such as B5, E3, F2, G2, X5 are concrete VCL codes.
 - VCAVS packages must call concrete VCL codes for reproducibility.
 
+## Category Layer｜Register / not Freeze
+
+- P｜Premium Graphic
+
+Governance:
+
+- P is a Register-level category candidate, not Freeze and not Canon.
+- P was added after RFC and audit review.
+- P must not silently absorb poster, prop, mecha, runtime, or character DNA controls.
+- Future changes to P require Candidate → Audit → Register / Freeze review.
+
 ## Numbered Code Registry｜FREEZE baseline
 
 ### A｜Cinematic Anime
@@ -93,6 +104,27 @@ Governance:
 - X4｜Texture Collapse Detection
 - X5｜Commercial Delivery Safety
 
+## Numbered Code Registry｜Register / not Freeze
+
+### P｜Premium Graphic
+
+- P1｜Shape Dominance Hierarchy
+- P2｜Limited Premium Palette
+- P3｜Flat Graphic Rendering
+- P4｜Graphic Surface Block
+
+Notes:
+
+- P1｜Shape Dominance Hierarchy controls primary shape dominance, large-medium-small mass priority, shape-first identity, anti-illustration silhouette drift, and thumbnail-readable mass structure.
+- P2｜Limited Premium Palette controls limited palette, accent restraint, large flat color masses, and avoidance of color drift.
+- P3｜Flat Graphic Rendering controls low-render-frequency premium graphic finish and avoids SSR / cinematic / luxury material drift.
+- P4｜Graphic Surface Block controls large readable surface grouping such as hair blocks, cloth blocks, armor-like fashion blocks, and background support shapes.
+
+Boundary:
+
+- P does not include prop readability, poster readability, mecha governance, runtime, character DNA, worldbuilding, or long prompts.
+- Prop readability and poster readability require separate audit before becoming VCL codes.
+
 ## Governance Notes
 
-This registry is a frozen v0.1 baseline, not canon. Future changes require versioned Candidate → Audit → Freeze/Canon. Silent mutation is forbidden.
+This registry keeps the frozen v0.1 baseline intact while adding Register / not Freeze records. Future changes require versioned Candidate → Audit → Freeze/Canon. Silent mutation is forbidden.
