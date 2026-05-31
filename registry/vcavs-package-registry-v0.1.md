@@ -117,11 +117,11 @@ Function: safe fashion gravure, premium Japanese gravure, soft cloudy light, Kod
 
 Boundary: not adult-oriented, not fetish, not exaggerated body proportion, not AI sexy pose.
 
-## Register-Level Packages
+## Frozen Extension Packages
 
-### VCAVS-REGISTER｜Premium Graphic Character Style
+### VCAVS-FREEZE｜Premium Graphic Character Style
 
-Status: Register / not Freeze / not Canon
+Status: Freeze / not Canon
 
 Mapping:
 
@@ -135,7 +135,13 @@ Boundary: not character DNA, not poster typography, not prop readability, not me
 
 Known risk: mature female fashion-character subjects may drift toward Luxury Character Sheet Drift. Character likeness failure does not automatically invalidate VCAVS style validation.
 
-Source audit: `audits/2026-05-31-premium-graphic-character-style-vcavs-register-audit.md`.
+Source register audit: `audits/2026-05-31-premium-graphic-character-style-vcavs-register-audit.md`.
+
+Source freeze review: `reviews/2026-05-31-premium-graphic-character-style-freeze-review.md`.
+
+Source freeze acceptance audit: `audits/2026-05-31-premium-graphic-character-style-freeze-acceptance-audit.md`.
+
+Previous register entry: `VCAVS-REGISTER｜Premium Graphic Character Style`, superseded by this Freeze entry.
 
 ## Governance
 
