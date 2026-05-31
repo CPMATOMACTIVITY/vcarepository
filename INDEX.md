@@ -31,7 +31,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 
 - `registry/vcl-registry-v0.1.md` — VCL Category Registry and Numbered Code Registry v0.1. Status: FREEZE baseline / not Canon.
 - `registry/vcavs-package-registry-v0.1.md` — VCAVS Package Registry v0.1. Status: FREEZE baseline / not Canon.
-- `registry/research-hypothesis.md` — PGS research hypotheses. Status: Register / not Freeze.
+- `registry/research-hypothesis.md` — PGS research hypotheses. Includes AI-feeling, Observer Swap, Internal Field Separation, and Heartbeat Case. Status: Register / not Freeze.
 - `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze. Includes RT-PD-01, RT-LS-01, RT-SH-01.
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze.
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
@@ -54,6 +54,10 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `rfcs/RFC-20260531-long-skirt-runtime.md` — Long Skirt Runtime RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-shoe-runtime.md` — Shoe Runtime RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-character-lock-research.md` — Character Lock Research RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-ai-feeling-research.md` — AI-feeling Research RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-observer-swap-test.md` — Observer Swap Test RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-internal-field-separation-test.md` — Internal Field Separation Test RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-heartbeat-case.md` — Heartbeat Case RFC. Status: Candidate; audited to Register.
 
 ### Audits
 
@@ -74,6 +78,10 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-long-skirt-runtime-audit.md` — Long Skirt Runtime audit.
 - `audits/2026-05-31-shoe-runtime-audit.md` — Shoe Runtime audit.
 - `audits/2026-05-31-character-lock-research-audit.md` — Character Lock Research audit.
+- `audits/2026-05-31-ai-feeling-research-audit.md` — AI-feeling Research audit.
+- `audits/2026-05-31-observer-swap-test-audit.md` — Observer Swap Test audit.
+- `audits/2026-05-31-internal-field-separation-test-audit.md` — Internal Field Separation Test audit.
+- `audits/2026-05-31-heartbeat-case-audit.md` — Heartbeat Case audit.
 
 ### Templates
 
@@ -129,6 +137,10 @@ Frozen baseline packages:
 - RESEARCH-00001｜HSD Research
 - RESEARCH-00002｜HF Research
 - RESEARCH-CHAR-00001｜Character Lock Research
+- RH-PGS-00007｜AI-feeling Research
+- TEST-PGS-00001｜Observer Swap Test
+- TEST-PGS-00002｜Internal Field Separation Test
+- CASE-PGS-00001｜Heartbeat Case
 - RT-PD-01｜Paper Doll Runtime
 - RT-LS-01｜Long Skirt Runtime
 - RT-SH-01｜Shoe Runtime
@@ -171,7 +183,7 @@ Batch operations are allowed only when each item keeps its own ID, status, RFC, 
 
 ## Next Recommended Work
 
-1. PGS Deep Backfill.
-2. Google Sheets sync using batch update only.
-3. Freeze Review for Fish Scale / Detail Hierarchy / Commercial Delivery after dedicated review.
-4. Latent Pollution / Replacement Workflow records.
+1. Google Sheets sync using batch update only.
+2. Freeze Review for Fish Scale / Detail Hierarchy / Commercial Delivery after dedicated review.
+3. Latent Pollution / Replacement Workflow records.
+4. VCA Test Case Protocol / ICG / SCC backfill.
