@@ -20,9 +20,10 @@ Candidate → RFC → Audit → Register → Freeze → Canon
 
 ## ARTIFACT-00001｜Fish Scale Artifact
 
-Status: Register / Freeze Candidate
+Status: Freeze
 Source RFC: `rfcs/RFC-20260531-fish-scale-artifact.md`
 Source Audit: `audits/2026-05-31-fish-scale-artifact-audit.md`
+Source Freeze Review: `reviews/2026-05-31-fish-scale-artifact-freeze-review.md`
 
 Definition:
 
@@ -44,9 +45,10 @@ Related Research:
 
 ## FRAMEWORK-00001｜Detail Hierarchy Truth Framework
 
-Status: Register / Freeze Candidate
+Status: Freeze
 Source RFC: `rfcs/RFC-20260531-detail-hierarchy-truth-framework.md`
 Source Audit: `audits/2026-05-31-detail-hierarchy-truth-framework-audit.md`
+Source Freeze Review: `reviews/2026-05-31-detail-hierarchy-truth-framework-freeze-review.md`
 
 Definition:
 
@@ -83,9 +85,10 @@ Related Research:
 
 ## RULE-00001｜Commercial Delivery Failure Rule
 
-Status: Register / Freeze Candidate
+Status: Freeze
 Source RFC: `rfcs/RFC-20260531-commercial-delivery-failure-rule.md`
 Source Audit: `audits/2026-05-31-commercial-delivery-failure-rule-audit.md`
+Source Freeze Review: `reviews/2026-05-31-commercial-delivery-failure-rule-freeze-review.md`
 
 Definition:
 
@@ -249,7 +252,6 @@ Related Records:
 
 ## Current Follow-up
 
-- Conduct final Freeze review for Freeze Candidate records individually.
 - Add structured test evidence for HSD and HF before any Freeze promotion.
 - Re-audit Character Lock Research, Latent Pollution Research, and Replacement Workflow Research after structured replacement tests are recorded.
 - Maintain item-by-item audit for future status changes.
