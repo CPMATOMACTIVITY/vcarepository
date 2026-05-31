@@ -147,8 +147,40 @@ Related Research:
 - Commercial Delivery Failure Rule
 - X5 Commercial Delivery Safety
 
+## RESEARCH-CHAR-00001｜Character Lock Research
+
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-character-lock-research.md`
+Source Audit: `audits/2026-05-31-character-lock-research-audit.md`
+
+Definition:
+
+Character Lock Research investigates methods for preserving character identity and appearance continuity across generation, replacement, multi-pass workflows, and reference-based edits.
+
+Boundary:
+
+Character Lock Research is not Character Registry itself, Character DNA Anchor itself, Appearance Anchor itself, VCAVS package, VCL code, or Runtime state by itself.
+
+Historical Findings:
+
+- character replacement can fail when latent influence overwhelms character lock
+- multi-pass workflows may dilute character identity
+- character lock strength must be evaluated separately from style or composition
+- shared composition may hide true character-lock weakness
+
+Related Records:
+
+- Character Registry
+- Anchor Registry
+- Runtime Registry
+- Drift-resistant Runtime
+- Alice Character Records
+- VCA Test Case Protocol
+- Latent Pollution Research
+
 ## Current Follow-up
 
 - Conduct final Freeze review for Freeze Candidate records individually.
 - Add structured test evidence for HSD and HF before any Freeze promotion.
+- Re-audit Character Lock Research after structured character replacement tests are recorded.
 - Maintain item-by-item audit for future status changes.
