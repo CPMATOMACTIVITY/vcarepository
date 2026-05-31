@@ -33,6 +33,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 
 - `registry/vcl-registry-v0.1.md` — VCL Category Registry and Numbered Code Registry v0.1. Status: FREEZE baseline / not Canon.
 - `registry/vcavs-package-registry-v0.1.md` — VCAVS Package Registry v0.1. Status: FREEZE baseline / not Canon.
+- `registry/style-research.md` — Style Research Registry. Includes SRA Family. Status: Register / not Freeze.
 - `registry/research-hypothesis.md` — PGS research hypotheses. Includes AI-feeling, Observer Swap, Internal Field Separation, and Heartbeat Case. Status: Register / not Freeze.
 - `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze. Includes RT-PD-01, RT-LS-01, RT-SH-01.
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze. Includes Facial DNA Anchor.
@@ -65,6 +66,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `rfcs/RFC-20260531-replacement-workflow-research.md` — Replacement Workflow Research RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-vca-test-case-protocol.md` — VCA Test Case Protocol / ICG / SCC RFC. Status: Candidate; audited to Register / Freeze Candidate.
 - `rfcs/RFC-20260531-facial-dna-anchor.md` — Facial DNA Anchor RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-sra-family.md` — SRA Family RFC. Status: Candidate; audited to Register.
 
 ### Audits
 
@@ -92,6 +94,8 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-latent-pollution-research-audit.md` — Latent Pollution Research audit.
 - `audits/2026-05-31-replacement-workflow-research-audit.md` — Replacement Workflow Research audit.
 - `audits/2026-05-31-vca-test-case-protocol-audit.md` — VCA Test Case Protocol / ICG / SCC audit.
+- `audits/2026-05-31-sra-family-rfc-audit.md` — SRA Family RFC audit.
+- `audits/AUDIT-SRA-FAMILY-001-sra-family-repository-audit.md` — SRA Family repository audit.
 - `audits/AUDIT-REPO-GAP-001.md` / `audits/2026-05-31-repository-gap-audit.md` — Repository gap audit.
 - `audits/AUDIT-ALICE-REPO-001-alice-repository-coverage-audit.md` — Alice repository coverage audit.
 - `audits/AUDIT-ANCHOR-001-facial-dna-anchor-audit.md` — Facial DNA Anchor concept audit.
@@ -185,6 +189,7 @@ Frozen baseline packages:
 - Google Sheets Sync Plan
 - GitHub / Google Sheets Source of Truth Rule
 - ANCHOR-FACE-DNA-01｜Facial DNA Anchor
+- STYLE-RESEARCH-00001｜SRA Family
 - RESEARCH-00001｜HSD Research
 - RESEARCH-00002｜HF Research
 - RESEARCH-CHAR-00001｜Character Lock Research
@@ -249,6 +254,6 @@ Freeze Review must use `templates/freeze-review-template.md` and must remain ite
 
 ## Next Recommended Work
 
-1. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
-2. Continue Repository Gap Audit Phase 2: SRA Family Audit.
+1. Add visual examples / benchmark references for SRA Family.
+2. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
 3. Google Sheets sync remains paused until write stability improves.
