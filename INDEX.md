@@ -37,7 +37,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze. Includes RT-PD-01, RT-LS-01, RT-SH-01.
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze.
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
-- `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes Fish Scale, Detail Hierarchy, Commercial Delivery, HSD, HF, Character Lock, Latent Pollution, and Replacement Workflow records.
+- `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes frozen Fish Scale, Detail Hierarchy, Commercial Delivery, plus HSD, HF, Character Lock, Latent Pollution, and Replacement Workflow records.
 
 ### RFCs
 
@@ -89,6 +89,12 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-latent-pollution-research-audit.md` — Latent Pollution Research audit.
 - `audits/2026-05-31-replacement-workflow-research-audit.md` — Replacement Workflow Research audit.
 
+### Freeze Reviews
+
+- `reviews/2026-05-31-fish-scale-artifact-freeze-review.md` — Fish Scale Artifact Freeze Review. Decision: Freeze.
+- `reviews/2026-05-31-detail-hierarchy-truth-framework-freeze-review.md` — Detail Hierarchy Truth Framework Freeze Review. Decision: Freeze.
+- `reviews/2026-05-31-commercial-delivery-failure-rule-freeze-review.md` — Commercial Delivery Failure Rule Freeze Review. Decision: Freeze.
+
 ### Templates
 
 - `templates/rfc-template.md` — RFC template.
@@ -127,6 +133,12 @@ Frozen baseline packages:
 - VCAVS-00007｜Premium SSR Character Poster = C1 + C3 + C4 + D3 + X5
 - VCAVS-00008｜Healthy Sexy = B2 + B5 + E1 + F2 + G2 + X3
 
+### Core Production Knowledge Freeze
+
+- ARTIFACT-00001｜Fish Scale Artifact
+- FRAMEWORK-00001｜Detail Hierarchy Truth Framework
+- RULE-00001｜Commercial Delivery Failure Rule
+
 ## Register-Level Records
 
 - VCA system definition baseline
@@ -140,9 +152,6 @@ Frozen baseline packages:
 - Archive Policy
 - Google Sheets Sync Plan
 - GitHub / Google Sheets Source of Truth Rule
-- ARTIFACT-00001｜Fish Scale Artifact
-- FRAMEWORK-00001｜Detail Hierarchy Truth Framework
-- RULE-00001｜Commercial Delivery Failure Rule
 - RESEARCH-00001｜HSD Research
 - RESEARCH-00002｜HF Research
 - RESEARCH-CHAR-00001｜Character Lock Research
@@ -158,9 +167,7 @@ Frozen baseline packages:
 
 ## Freeze Candidate Records
 
-- ARTIFACT-00001｜Fish Scale Artifact
-- FRAMEWORK-00001｜Detail Hierarchy Truth Framework
-- RULE-00001｜Commercial Delivery Failure Rule
+None currently pending after 2026-05-31 Core Production Knowledge Freeze Reviews.
 
 ## Working Boundary
 
@@ -198,6 +205,6 @@ Freeze Review must use `templates/freeze-review-template.md` and must remain ite
 
 ## Next Recommended Work
 
-1. Freeze Review for Fish Scale / Detail Hierarchy / Commercial Delivery using the Freeze Review template.
-2. VCA Test Case Protocol / ICG / SCC backfill.
+1. VCA Test Case Protocol / ICG / SCC backfill.
+2. Latent Pollution / Replacement Workflow structured test records.
 3. Google Sheets sync remains paused until write stability improves.
