@@ -23,7 +23,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 
 ### Governance
 
-- `governance/vcl-vcavs-governance.md` — VCL / VCAVS terminology stability, registry add/remove rules, expansion proposal rule, and no silent mutation rule.
+- `governance/vcl-vcavs-governance.md` — VCL / VCAVS terminology stability, registry add/remove rules, expansion proposal rule, batch guideline, and no silent mutation rule.
 - `governance/google-sheets-quota-handling.md` — GitHub-first rule, Google Sheets as index/dashboard, and batch sync policy.
 - `governance/archive-policy.md` — archive and inactive-record handling. Status: Register / not Freeze.
 
@@ -32,10 +32,10 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/vcl-registry-v0.1.md` — VCL Category Registry and Numbered Code Registry v0.1. Status: FREEZE baseline / not Canon.
 - `registry/vcavs-package-registry-v0.1.md` — VCAVS Package Registry v0.1. Status: FREEZE baseline / not Canon.
 - `registry/research-hypothesis.md` — PGS research hypotheses. Status: Register / not Freeze.
-- `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze.
+- `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze. Includes RT-PD-01, RT-LS-01, RT-SH-01.
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze.
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
-- `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes ARTIFACT-00001 and FRAMEWORK-00001 as Register / Freeze Candidate.
+- `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes Fish Scale, Detail Hierarchy, Commercial Delivery, HSD, and HF records.
 
 ### RFCs
 
@@ -47,6 +47,12 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `rfcs/RFC-20260531-alice-character-candidate.md` — Alice Character Candidate RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-fish-scale-artifact.md` — Fish Scale Artifact RFC. Status: Candidate; audited to Register / Freeze Candidate.
 - `rfcs/RFC-20260531-detail-hierarchy-truth-framework.md` — Detail Hierarchy Truth Framework RFC. Status: Candidate; audited to Register / Freeze Candidate.
+- `rfcs/RFC-20260531-commercial-delivery-failure-rule.md` — Commercial Delivery Failure Rule RFC. Status: Candidate; audited to Register / Freeze Candidate.
+- `rfcs/RFC-20260531-hsd-research.md` — HSD Research RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-hf-research.md` — HF Research RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-paper-doll-runtime.md` — Paper Doll Runtime RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-long-skirt-runtime.md` — Long Skirt Runtime RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-shoe-runtime.md` — Shoe Runtime RFC. Status: Candidate; audited to Register.
 
 ### Audits
 
@@ -60,6 +66,12 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-alice-character-candidate-audit.md` — Alice Character Candidate audit.
 - `audits/2026-05-31-fish-scale-artifact-audit.md` — Fish Scale Artifact audit.
 - `audits/2026-05-31-detail-hierarchy-truth-framework-audit.md` — Detail Hierarchy Truth Framework audit.
+- `audits/2026-05-31-commercial-delivery-failure-rule-audit.md` — Commercial Delivery Failure Rule audit.
+- `audits/2026-05-31-hsd-research-audit.md` — HSD Research audit.
+- `audits/2026-05-31-hf-research-audit.md` — HF Research audit.
+- `audits/2026-05-31-paper-doll-runtime-audit.md` — Paper Doll Runtime audit.
+- `audits/2026-05-31-long-skirt-runtime-audit.md` — Long Skirt Runtime audit.
+- `audits/2026-05-31-shoe-runtime-audit.md` — Shoe Runtime audit.
 
 ### Templates
 
@@ -111,11 +123,18 @@ Frozen baseline packages:
 - Archive Policy
 - ARTIFACT-00001｜Fish Scale Artifact
 - FRAMEWORK-00001｜Detail Hierarchy Truth Framework
+- RULE-00001｜Commercial Delivery Failure Rule
+- RESEARCH-00001｜HSD Research
+- RESEARCH-00002｜HF Research
+- RT-PD-01｜Paper Doll Runtime
+- RT-LS-01｜Long Skirt Runtime
+- RT-SH-01｜Shoe Runtime
 
 ## Freeze Candidate Records
 
 - ARTIFACT-00001｜Fish Scale Artifact
 - FRAMEWORK-00001｜Detail Hierarchy Truth Framework
+- RULE-00001｜Commercial Delivery Failure Rule
 
 ## Working Boundary
 
@@ -145,9 +164,11 @@ Research hypotheses must not silently promote themselves into Freeze or Canon.
 
 Individual character entries require separate Candidate / RFC and audit before registration.
 
+Batch operations are allowed only when each item keeps its own ID, status, RFC, audit, boundary, risk, and source references. Freeze decisions remain item-by-item.
+
 ## Next Recommended Work
 
-1. Create RFC for Commercial Delivery Failure Rule.
-2. Create RFC for HSD Research.
-3. Create RFC for HF Research.
-4. Sync GitHub records to Google Sheets using batch update only.
+1. Batch 04｜Character Lock Research.
+2. PGS Deep Backfill.
+3. Google Sheets sync using batch update only.
+4. Freeze Review for Fish Scale / Detail Hierarchy / Commercial Delivery after dedicated review.
