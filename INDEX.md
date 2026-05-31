@@ -38,7 +38,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze.
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
 - `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes frozen Fish Scale, Detail Hierarchy, Commercial Delivery, plus HSD, HF, Character Lock, Latent Pollution, and Replacement Workflow records.
-- `registry/validation-protocols.md` — Validation Protocols Registry. Includes VCA Test Case Protocol, ICG, and SCC. Status: Register / Freeze Candidate.
+- `registry/validation-protocols.md` — Validation Protocols Registry. Includes frozen VCA Test Case Protocol, ICG, and SCC.
 
 ### RFCs
 
@@ -97,6 +97,9 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `reviews/2026-05-31-fish-scale-artifact-freeze-review.md` — Fish Scale Artifact Freeze Review. Decision: Freeze.
 - `reviews/2026-05-31-detail-hierarchy-truth-framework-freeze-review.md` — Detail Hierarchy Truth Framework Freeze Review. Decision: Freeze.
 - `reviews/2026-05-31-commercial-delivery-failure-rule-freeze-review.md` — Commercial Delivery Failure Rule Freeze Review. Decision: Freeze.
+- `reviews/2026-05-31-vca-test-case-protocol-freeze-review.md` — VCA Test Case Protocol Freeze Review. Decision: Freeze.
+- `reviews/2026-05-31-independent-comparative-generation-freeze-review.md` — ICG Freeze Review. Decision: Freeze.
+- `reviews/2026-05-31-shared-composition-collapse-prevention-freeze-review.md` — SCC Freeze Review. Decision: Freeze.
 
 ### Templates
 
@@ -142,6 +145,12 @@ Frozen baseline packages:
 - FRAMEWORK-00001｜Detail Hierarchy Truth Framework
 - RULE-00001｜Commercial Delivery Failure Rule
 
+### Validation Protocol Freeze
+
+- PROTOCOL-00001｜VCA Test Case Protocol
+- METHOD-00001｜Independent Comparative Generation
+- GUARD-00001｜Shared Composition Collapse Prevention
+
 ## Register-Level Records
 
 - VCA system definition baseline
@@ -167,15 +176,10 @@ Frozen baseline packages:
 - RT-PD-01｜Paper Doll Runtime
 - RT-LS-01｜Long Skirt Runtime
 - RT-SH-01｜Shoe Runtime
-- PROTOCOL-00001｜VCA Test Case Protocol
-- METHOD-00001｜Independent Comparative Generation
-- GUARD-00001｜Shared Composition Collapse Prevention
 
 ## Freeze Candidate Records
 
-- PROTOCOL-00001｜VCA Test Case Protocol
-- METHOD-00001｜Independent Comparative Generation
-- GUARD-00001｜Shared Composition Collapse Prevention
+None currently pending after 2026-05-31 Validation Protocol Freeze Reviews.
 
 ## Working Boundary
 
@@ -213,6 +217,5 @@ Freeze Review must use `templates/freeze-review-template.md` and must remain ite
 
 ## Next Recommended Work
 
-1. Freeze Review for VCA Test Case Protocol / ICG / SCC.
-2. Latent Pollution / Replacement Workflow structured test records.
-3. Google Sheets sync remains paused until write stability improves.
+1. Latent Pollution / Replacement Workflow structured test records.
+2. Google Sheets sync remains paused until write stability improves.
