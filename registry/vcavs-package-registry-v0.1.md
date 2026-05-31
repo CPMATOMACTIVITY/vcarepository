@@ -117,6 +117,26 @@ Function: safe fashion gravure, premium Japanese gravure, soft cloudy light, Kod
 
 Boundary: not adult-oriented, not fetish, not exaggerated body proportion, not AI sexy pose.
 
+## Register-Level Packages
+
+### VCAVS-REGISTER｜Premium Graphic Character Style
+
+Status: Register / not Freeze / not Canon
+
+Mapping:
+
+```text
+P1 + P2 + P3 + P4 + X5
+```
+
+Function: premium graphic character style using shape dominance hierarchy, limited premium palette, flat graphic rendering, graphic surface blocks, and commercial delivery safety. Suitable for character illustrations that need strong graphic readability and low-render-frequency commercial finish without becoming SSR, cinematic, or luxury character-sheet rendering.
+
+Boundary: not character DNA, not poster typography, not prop readability, not mecha governance, not worldbuilding, not runtime, not long prompt, not infographic sheet layout, not SSR render showcase.
+
+Known risk: mature female fashion-character subjects may drift toward Luxury Character Sheet Drift. Character likeness failure does not automatically invalidate VCAVS style validation.
+
+Source audit: `audits/2026-05-31-premium-graphic-character-style-vcavs-register-audit.md`.
+
 ## Governance
 
 - VCAVS packages must store Name, VCL Mapping, Function, Boundary, Status.
