@@ -344,3 +344,341 @@ Premium Graphic Character Style Research is not:
 - Monitor whether P1 requires future wording refinement.
 - Consider separate research for Graphic Mascot if mascot cases continue to behave differently from long-proportion characters.
 - Do not Freeze `VCAVS-REGISTER｜Premium Graphic Character Style` until additional stability evidence exists.
+
+---
+
+## STYLE-RESEARCH-00003｜Shape Discipline and Fantasy Drift Research
+
+Status: Register / not Freeze
+Source Conversation: `2026-05-31｜Yu Taijun / Mu Guiying Japanese Prestige Style Test`
+Related Research: `STYLE-RESEARCH-00002｜Premium Graphic Character Style Research`
+
+## Definition
+
+Shape Discipline and Fantasy Drift Research studies the failure and recovery pattern that occurs when a historical character is pushed toward a prestige illustrative style before the character archetype has been sufficiently locked.
+
+The research began as a test of Japanese prestige illustration direction for Yu Taijun and Mu Guiying. The test showed that a desired reference feeling can be misread as surface decoration, paper texture, calligraphy, ink splashes, ornamental costume, and mythic fantasy atmosphere. These surface features may produce attractive images, but they can also overwrite the intended character archetype.
+
+## Core Principle
+
+```text
+Character Identity before Style Identity
+```
+
+A character image should first preserve the intended archetype, role, and identity logic. Style should support character readability. Style should not replace the character with a generic visual archetype such as fantasy maiden, holy empress, celestial priestess, or decorative mythic icon.
+
+## Key Finding
+
+The research separated style language from shape language.
+
+```text
+Style Language ≠ Shape Language
+```
+
+A style reference may contain useful shape logic, but AI generation often extracts the wrong layer. It may copy surface markers such as ink texture, paper grain, calligraphy, and decorative linework while missing the more important shape logic: mass hierarchy, silhouette authority, ornament suppression, and controlled information reduction.
+
+## Confirmed Research Concepts
+
+### Shape Discipline
+
+Shape Discipline is the use of large readable masses, silhouette control, reduced ornament frequency, and detail reduction resilience to protect character appeal and archetype readability.
+
+It is not a new style by itself. It is a governance principle that may inform VCL, VCAVS, Art Bible modules, or future runtime controls after separate audit.
+
+### Fantasy Drift
+
+Fantasy Drift occurs when a character with a concrete archetype is overwritten by a generic prestige-fantasy archetype. In the test, a military heroine could drift into a fantasy maiden, and an elder war matriarch could drift into a holy empress or mythic priestess.
+
+Fantasy Drift is especially likely when prestige, mythic, Japanese historical, ink-wash, paper, gold ornament, calligraphy, and ceremonial language are stacked without strong archetype protection.
+
+## Validation Summary
+
+### Yu Taijun Test
+
+The Yu Taijun test showed that elder authority can survive mythic illustration treatment better than young military hero identity. The image produced a strong decorative mythic portrait feeling, but it also moved away from political and military realism toward sacred authority.
+
+Finding:
+
+```text
+Elder authority characters may tolerate mythic portrait drift, but military-political realism can be weakened by holy-empress bias.
+```
+
+### Mu Guiying Failed Mythic Test
+
+The first Mu Guiying test failed because the character became a decorative fantasy maiden / celestial warrior rather than a young female military commander. The result was visually interesting but failed archetype integrity.
+
+Finding:
+
+```text
+A beautiful image can fail if the intended archetype is overwritten.
+```
+
+### Mu Guiying Shape Discipline Recovery Test
+
+The later Mu Guiying test recovered part of the commander archetype by restoring spear presence, military stance, black-white-red mass structure, and reduced background overload. However, it remained only a partial pass because hair strands, armor segmentation, modern anime beauty face, and decorative brush energy still weakened full shape discipline.
+
+Finding:
+
+```text
+Shape recovery requires reduction, not additional prestige decoration.
+```
+
+## Major Drift Patterns
+
+### Surface-Style Extraction Drift
+
+Surface-Style Extraction Drift occurs when AI generation extracts visible surface cues from a target direction while missing the structural logic. It may reproduce ink, paper, calligraphy, gold accents, brush splashes, or ornamental costume while failing to preserve the intended shape discipline.
+
+### Fantasy Maiden Drift
+
+Fantasy Maiden Drift occurs when a female military or historical character becomes a generic ethereal beauty, celestial priestess, or passive mythic heroine. This usually weakens action identity, leadership presence, and hero-object integration.
+
+### Holy Empress Drift
+
+Holy Empress Drift occurs when an elder or sovereign historical character becomes overly sacred, divine, or ceremonial. It may be visually strong but can weaken human political authority and realism.
+
+### AI Brush Noise Drift
+
+AI Brush Noise Drift occurs when ink-wash or illustrative styles use brush splashes, hair strands, flying marks, paper cracks, and decorative noise to simulate high-end artistry. These additions can increase AI-feeling and reduce shape clarity.
+
+## Relationship to VCAVS
+
+This research is not yet a VCAVS package.
+
+Potential future VCAVS checks may include:
+
+```text
+Archetype Integrity Check
+Fantasy Drift Detection
+Shape-before-Detail Check
+Mass Dominance Check
+Hero Object Integration Check
+Detail Reduction Resilience Check
+```
+
+These checks require separate Candidate / RFC / Audit before becoming VCAVS entries.
+
+## Relationship to VCL
+
+This research may inform future VCL controls for:
+
+```text
+Shape Discipline
+Mass Dominance
+Ornament Suppression
+Hero Object Integration
+Fantasy Drift Prevention
+```
+
+However, this registry entry does not itself create new VCL codes.
+
+## Relationship to Style Research
+
+This entry supports and extends earlier Premium Graphic findings. Both directions confirm that premium character appeal often comes from primary shape dominance and controlled information reduction rather than detail accumulation.
+
+Unlike Premium Graphic, this research is not limited to flat graphic commercial style. It applies to prestige historical illustration, ink-wash character poster direction, and mythic portrait direction.
+
+## Boundary
+
+Shape Discipline and Fantasy Drift Research is not:
+
+- a VCAVS package
+- a VCL code
+- a runtime prompt
+- a named artist imitation system
+- a general Japanese style label
+- a full historical realism system
+- a character DNA anchor
+
+The research must not be used as a shortcut to imitate a specific living artist. Its value is in the general visual principles of shape control, character protection, and drift detection.
+
+## Risks
+
+- Confusing Shape Discipline with a style label.
+- Treating Fantasy Drift as always bad, even when mythic transformation is intentional.
+- Over-correcting into bland low-detail art.
+- Mistaking ink-wash surface effects for structural shape control.
+- Treating a character DNA failure as a style failure without separate evaluation.
+- Using living-artist names as runtime shortcuts instead of extracted general principles.
+
+## Current Follow-up
+
+- Test Shape Discipline on more Chinese historical heroes and heroines.
+- Separate character archetype lock from style direction in future prompts.
+- Audit whether Archetype Integrity Check should become a VCAVS validation item.
+- Audit whether Hero Object Integration belongs to VCL, VCAVS, or a separate object / prop governance layer.
+- Continue evaluating whether Shape Discipline is better stored as Art Bible principle, VCL extraction, or VCAVS check.
+
+---
+
+## STYLE-RESEARCH-00004｜Decorative Mythic Ink Portrait
+
+Status: Secondary Style Discovery / Register / not Freeze
+Source Conversation: `2026-05-31｜Yu Taijun Japanese Prestige Style Test`
+Parent Research: `STYLE-RESEARCH-00003｜Shape Discipline and Fantasy Drift Research`
+
+## Definition
+
+Decorative Mythic Ink Portrait is a decorative mythic portrait style that transforms historical or legendary figures into icon-like illustrated character entries. It uses parchment-like space, ink linework, muted gold ornament, calligraphic decoration, and restrained mythic atmosphere.
+
+This style is not strict historical realism and should not be treated as a character DNA solution. It is useful when the goal is to present a figure as a mythic-cultural icon, legendary record, artbook portrait, or prestige character chronicle.
+
+## Core Principle
+
+```text
+Mythic Icon Presence through Paper Space and Ornament Restraint
+```
+
+The style succeeds when the figure reads as a calm mythic icon within a designed paper field. Background space should feel like a designed manuscript or character chronicle, not a literal scene.
+
+## Visual Features
+
+- parchment or beige paper atmosphere
+- ink linework and fine illustrative contour
+- muted gold, black, brown, and mineral accent colors
+- calm frontal or three-quarter character presentation
+- icon-like dignity rather than action posing
+- decorative but restrained calligraphy / seal / manuscript elements
+- low literal background depth
+- mythic or ceremonial costume bias
+
+## Best Use
+
+Decorative Mythic Ink Portrait may support:
+
+- mythic authority figures
+- elder rulers
+- divine women
+- legendary cultural characters
+- artbook covers
+- character chronicles
+- historical figures intentionally treated as mythic icons
+
+## Risks
+
+- High Fantasy Drift risk.
+- Historical realism may be weakened.
+- Military or political realism may become overly sacred or ceremonial.
+- Strong action identity may be softened.
+- Character DNA may be replaced by generic mythic beauty or holy authority.
+- Ornament and calligraphic decoration may become surface noise.
+
+## VCAVS Notes
+
+This style may pass commercial polish while failing archetype integrity. It should be evaluated separately from character DNA.
+
+Suggested risk profile:
+
+```text
+Fantasy Drift: High
+Character Identity Risk: Medium to High
+Shape Discipline: Medium
+Commercial Polish: High
+Historical Realism: Low to Medium
+```
+
+## Boundary
+
+Decorative Mythic Ink Portrait is not:
+
+- Shape Discipline itself
+- a named artist style
+- strict historical character fidelity
+- military action illustration
+- generic ink-wash style
+- VCAVS package
+- VCL code
+
+## Current Follow-up
+
+- Validate with mythic authority figures and elder sovereign figures.
+- Avoid using for characters whose main appeal requires strong action identity unless combined with archetype lock.
+- Audit whether it can later become a governed style package after more examples.
+
+---
+
+## STYLE-RESEARCH-00005｜Ink-Wash Heroic Character Poster
+
+Status: Secondary Style Discovery / Register / not Freeze
+Source Conversation: `2026-05-31｜Mu Guiying Shape Discipline Recovery Test`
+Parent Research: `STYLE-RESEARCH-00003｜Shape Discipline and Fantasy Drift Research`
+
+## Definition
+
+Ink-Wash Heroic Character Poster is a heroic character poster style using ink-wash energy, black-white-red contrast, weapon-led composition, and simplified paper-space background to present historical warriors as premium commercial character visuals.
+
+It is more action-readable and commercially direct than Decorative Mythic Ink Portrait, but it still requires strong archetype locking because ink-wash brushwork and decorative energy can hide identity weakness.
+
+## Core Principle
+
+```text
+Heroic Readability through Ink Energy, Weapon Axis, and Limited Color Impact
+```
+
+The style succeeds when the character reads first as a hero archetype, with the weapon participating in silhouette and composition. Brush energy should support the figure rather than replace shape clarity.
+
+## Visual Features
+
+- white or pale paper-space background
+- black, white, and red as primary impact colors
+- weapon-led vertical or diagonal composition
+- ink-wash brush energy and limited flying marks
+- character-centered commercial poster framing
+- simplified background rather than literal battlefield depth
+- heroic stance, military gaze, or commander presence
+- moderate armor / costume detail with risk of segmentation overload
+
+## Best Use
+
+Ink-Wash Heroic Character Poster may support:
+
+- military heroines
+- martial heroes
+- spear / sword / polearm characters
+- Chinese historical action IP
+- mobile game event visuals
+- SNS character promotion
+- premium character poster tests
+
+## Risks
+
+- AI Brush Noise risk.
+- Hair strands may become overactive.
+- Armor segmentation may become too dense.
+- Weapon may remain a prop instead of an identity axis.
+- Character may drift into generic anime heroine.
+- Ink splashes may simulate energy without improving silhouette or archetype.
+
+## VCAVS Notes
+
+This style may produce strong commercial impact but needs archetype and hero-object checks.
+
+Suggested risk profile:
+
+```text
+Fantasy Drift: Medium
+Character Identity Risk: Medium
+Shape Discipline: Medium
+Commercial Polish: Medium to High
+Hero Object Dependency: High
+AI Brush Noise Risk: Medium to High
+```
+
+## Boundary
+
+Ink-Wash Heroic Character Poster is not:
+
+- Shape Discipline itself
+- full historical realism
+- generic wuxia ink style
+- a named artist style
+- VCAVS package
+- VCL code
+- character DNA anchor
+
+## Current Follow-up
+
+- Validate with additional military heroines and polearm / sword archetypes.
+- Test whether weapon-as-axis can be stabilized without increasing brush noise.
+- Audit whether Hero Object Integration should become a separate VCL or VCAVS item.
+- Monitor whether face design drifts into modern anime beauty and weakens historical weight.
