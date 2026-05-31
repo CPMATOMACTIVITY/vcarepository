@@ -20,9 +20,10 @@ Candidate → RFC → Audit → Register → Freeze → Canon
 
 ## PROTOCOL-00001｜VCA Test Case Protocol
 
-Status: Register / Freeze Candidate
+Status: Freeze
 Source RFC: `rfcs/RFC-20260531-vca-test-case-protocol.md`
 Source Audit: `audits/2026-05-31-vca-test-case-protocol-audit.md`
+Source Freeze Review: `reviews/2026-05-31-vca-test-case-protocol-freeze-review.md`
 
 Definition:
 
@@ -34,9 +35,10 @@ This protocol is not a style prompt, VCAVS package, VCL code, runtime by itself,
 
 ## METHOD-00001｜Independent Comparative Generation
 
-Status: Register / Freeze Candidate
+Status: Freeze
 Source RFC: `rfcs/RFC-20260531-vca-test-case-protocol.md`
 Source Audit: `audits/2026-05-31-vca-test-case-protocol-audit.md`
+Source Freeze Review: `reviews/2026-05-31-independent-comparative-generation-freeze-review.md`
 
 Definition:
 
@@ -53,9 +55,10 @@ Only static composite assembly allowed afterward
 
 ## GUARD-00001｜Shared Composition Collapse Prevention
 
-Status: Register / Freeze Candidate
+Status: Freeze
 Source RFC: `rfcs/RFC-20260531-vca-test-case-protocol.md`
 Source Audit: `audits/2026-05-31-vca-test-case-protocol-audit.md`
+Source Freeze Review: `reviews/2026-05-31-shared-composition-collapse-prevention-freeze-review.md`
 
 Definition:
 
@@ -80,6 +83,6 @@ Invalid Test Conditions:
 
 ## Current Follow-up
 
-- Conduct Freeze Review before promotion.
-- Use this protocol for formal VCA vs Native test cases.
+- Use these protocols for formal VCA vs Native test cases.
 - Keep casual previews separate from validation tests.
+- Future changes require Candidate Revision and audit.
