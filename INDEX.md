@@ -25,6 +25,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 
 - `governance/vcl-vcavs-governance.md` — VCL / VCAVS terminology stability, registry add/remove rules, expansion proposal rule, batch guideline, and no silent mutation rule.
 - `governance/google-sheets-quota-handling.md` — GitHub-first rule, Google Sheets as index/dashboard, and batch sync policy.
+- `governance/github-sheets-source-of-truth.md` — GitHub / Google Sheets source-of-truth rule. Status: Register / not Freeze.
 - `governance/archive-policy.md` — archive and inactive-record handling. Status: Register / not Freeze.
 
 ### Registry
@@ -132,6 +133,7 @@ Frozen baseline packages:
 - Character Registry framework
 - CHAR-ALICE-001｜Alice
 - Archive Policy
+- GitHub / Google Sheets Source of Truth Rule
 - ARTIFACT-00001｜Fish Scale Artifact
 - FRAMEWORK-00001｜Detail Hierarchy Truth Framework
 - RULE-00001｜Commercial Delivery Failure Rule
@@ -175,6 +177,8 @@ Candidate → Audit → Register → Freeze → Canon → Archive
 ```
 
 Frozen names, definitions, boundaries, mappings, status, and governance rules must not be changed silently.
+
+GitHub is the source of truth. Google Sheets is the read model / dashboard / index. If GitHub and Google Sheets conflict, GitHub wins.
 
 Research hypotheses must not silently promote themselves into Freeze or Canon.
 
