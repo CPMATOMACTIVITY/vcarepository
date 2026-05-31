@@ -35,7 +35,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/vcavs-package-registry-v0.1.md` — VCAVS Package Registry v0.1. Status: FREEZE baseline / not Canon.
 - `registry/research-hypothesis.md` — PGS research hypotheses. Includes AI-feeling, Observer Swap, Internal Field Separation, and Heartbeat Case. Status: Register / not Freeze.
 - `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze. Includes RT-PD-01, RT-LS-01, RT-SH-01.
-- `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze.
+- `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze. Includes Facial DNA Anchor.
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
 - `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes frozen Fish Scale, Detail Hierarchy, Commercial Delivery, plus HSD, HF, Character Lock, Latent Pollution, and Replacement Workflow records.
 - `registry/validation-protocols.md` — Validation Protocols Registry. Includes frozen VCA Test Case Protocol, ICG, and SCC.
@@ -64,6 +64,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `rfcs/RFC-20260531-latent-pollution-research.md` — Latent Pollution Research RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-replacement-workflow-research.md` — Replacement Workflow Research RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-vca-test-case-protocol.md` — VCA Test Case Protocol / ICG / SCC RFC. Status: Candidate; audited to Register / Freeze Candidate.
+- `rfcs/RFC-20260531-facial-dna-anchor.md` — Facial DNA Anchor RFC. Status: Candidate; audited to Register.
 
 ### Audits
 
@@ -91,6 +92,10 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-latent-pollution-research-audit.md` — Latent Pollution Research audit.
 - `audits/2026-05-31-replacement-workflow-research-audit.md` — Replacement Workflow Research audit.
 - `audits/2026-05-31-vca-test-case-protocol-audit.md` — VCA Test Case Protocol / ICG / SCC audit.
+- `audits/AUDIT-REPO-GAP-001.md` / `audits/2026-05-31-repository-gap-audit.md` — Repository gap audit.
+- `audits/AUDIT-ALICE-REPO-001-alice-repository-coverage-audit.md` — Alice repository coverage audit.
+- `audits/AUDIT-ANCHOR-001-facial-dna-anchor-audit.md` — Facial DNA Anchor concept audit.
+- `audits/2026-05-31-facial-dna-anchor-rfc-audit.md` — Facial DNA Anchor RFC audit.
 
 ### Freeze Reviews
 
@@ -106,6 +111,15 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `tests/2026-05-31-latent-pollution-structured-test-plan.md` — Latent Pollution structured test plan.
 - `tests/2026-05-31-replacement-workflow-structured-test-plan.md` — Replacement Workflow structured test plan.
 - `tests/runs/2026-05-31-lp04-face-similarity-drift-run01.md` — LP-04 historical baseline test run.
+- `tests/runs/2026-05-31-lp04-controlled-face-diversity-run02.md` — LP-04 controlled test design.
+- `tests/prompts/2026-05-31-lp04-controlled-face-diversity-generation-prompts.md` — LP-04 generation prompt set.
+- `tests/runs/2026-05-31-lp03a-texture-dna-carryover-run01.md` — LP-03A texture DNA carryover baseline.
+- `tests/runs/2026-05-31-lp03b-model-bias-texture-run01.md` — LP-03B model bias texture baseline.
+- `tests/runs/2026-05-31-lp03c-hf-texture-collapse-run01.md` — LP-03C HF texture collapse baseline.
+
+### Root Cause Audits
+
+- `audits/AUDIT-FS-ROOT-001-fish-scale-root-cause-audit.md` — Fish Scale Root Cause Audit.
 
 ### Templates
 
@@ -170,6 +184,7 @@ Frozen baseline packages:
 - Archive Policy
 - Google Sheets Sync Plan
 - GitHub / Google Sheets Source of Truth Rule
+- ANCHOR-FACE-DNA-01｜Facial DNA Anchor
 - RESEARCH-00001｜HSD Research
 - RESEARCH-00002｜HF Research
 - RESEARCH-CHAR-00001｜Character Lock Research
@@ -188,6 +203,11 @@ Frozen baseline packages:
 - TESTPLAN-20260531-LP-001｜Latent Pollution Structured Test Plan
 - TESTPLAN-20260531-RW-001｜Replacement Workflow Structured Test Plan
 - RUN-20260531-LP04-001｜Face Similarity Drift Historical Baseline
+- RUN-20260531-LP04-002｜Controlled Face Diversity Test Design
+- PROMPTSET-20260531-LP04-001｜LP-04 Controlled Face Diversity Generation Prompts
+- RUN-20260531-LP03A-001｜Texture DNA Carryover Historical Baseline
+- RUN-20260531-LP03B-001｜Model Bias Texture Historical Baseline
+- RUN-20260531-LP03C-001｜HF Texture Collapse Historical Baseline
 
 ## Freeze Candidate Records
 
@@ -229,7 +249,6 @@ Freeze Review must use `templates/freeze-review-template.md` and must remain ite
 
 ## Next Recommended Work
 
-1. Execute controlled LP-04 Multi-character Face Diversity Test.
-2. Execute LP-03 Texture DNA Contamination Test.
-3. Execute RW-03 Composition Inheritance Check.
-4. Google Sheets sync remains paused until write stability improves.
+1. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
+2. Continue Repository Gap Audit Phase 2: SRA Family Audit.
+3. Google Sheets sync remains paused until write stability improves.
