@@ -37,7 +37,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze. Includes RT-PD-01, RT-LS-01, RT-SH-01.
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze.
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
-- `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes Fish Scale, Detail Hierarchy, Commercial Delivery, HSD, HF, and Character Lock records.
+- `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes Fish Scale, Detail Hierarchy, Commercial Delivery, HSD, HF, Character Lock, Latent Pollution, and Replacement Workflow records.
 
 ### RFCs
 
@@ -60,6 +60,8 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `rfcs/RFC-20260531-observer-swap-test.md` — Observer Swap Test RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-internal-field-separation-test.md` — Internal Field Separation Test RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-heartbeat-case.md` — Heartbeat Case RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-latent-pollution-research.md` — Latent Pollution Research RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-replacement-workflow-research.md` — Replacement Workflow Research RFC. Status: Candidate; audited to Register.
 
 ### Audits
 
@@ -84,6 +86,8 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/2026-05-31-observer-swap-test-audit.md` — Observer Swap Test audit.
 - `audits/2026-05-31-internal-field-separation-test-audit.md` — Internal Field Separation Test audit.
 - `audits/2026-05-31-heartbeat-case-audit.md` — Heartbeat Case audit.
+- `audits/2026-05-31-latent-pollution-research-audit.md` — Latent Pollution Research audit.
+- `audits/2026-05-31-replacement-workflow-research-audit.md` — Replacement Workflow Research audit.
 
 ### Templates
 
@@ -142,6 +146,8 @@ Frozen baseline packages:
 - RESEARCH-00001｜HSD Research
 - RESEARCH-00002｜HF Research
 - RESEARCH-CHAR-00001｜Character Lock Research
+- RESEARCH-00003｜Latent Pollution Research
+- RESEARCH-00004｜Replacement Workflow Research
 - RH-PGS-00007｜AI-feeling Research
 - TEST-PGS-00001｜Observer Swap Test
 - TEST-PGS-00002｜Internal Field Separation Test
@@ -192,7 +198,6 @@ Freeze Review must use `templates/freeze-review-template.md` and must remain ite
 
 ## Next Recommended Work
 
-1. Google Sheets sync using batch update only.
-2. Freeze Review for Fish Scale / Detail Hierarchy / Commercial Delivery using the Freeze Review template.
-3. Latent Pollution / Replacement Workflow records.
-4. VCA Test Case Protocol / ICG / SCC backfill.
+1. Freeze Review for Fish Scale / Detail Hierarchy / Commercial Delivery using the Freeze Review template.
+2. VCA Test Case Protocol / ICG / SCC backfill.
+3. Google Sheets sync remains paused until write stability improves.
