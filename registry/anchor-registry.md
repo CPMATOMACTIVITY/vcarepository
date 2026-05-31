@@ -33,6 +33,7 @@ Anchor is not:
 Anchor may cover:
 
 - character identity reference
+- facial identity reference
 - appearance reference
 - style-package reference
 - state reference
@@ -52,6 +53,41 @@ VCL = which concrete visual commands are executed
 Status: Register / not Freeze
 
 Definition: Character DNA Anchor preserves core character identity reference across visual production and review.
+
+## ANCHOR-FACE-DNA-01｜Facial DNA Anchor
+
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-facial-dna-anchor.md`
+Source Audit: `audits/2026-05-31-facial-dna-anchor-rfc-audit.md`
+Source Concept Audit: `audits/AUDIT-ANCHOR-001-facial-dna-anchor-audit.md`
+
+Definition: Facial DNA Anchor preserves the stable, recognizable facial identity pattern of a character or subject.
+
+May include:
+
+- face shape
+- eye shape
+- brow pattern
+- nose / mouth relationship
+- expression tendency
+- charm pattern
+- age impression
+- facial asymmetry or uniqueness
+- facial recognition signature
+
+Boundary: Facial DNA Anchor is not full Character DNA Anchor, full Appearance Anchor, hairstyle alone, costume, lighting, pose, VCAVS style, beauty score, or generic attractive face pattern.
+
+Relationship:
+
+```text
+Character DNA Anchor
+↓
+Facial DNA Anchor
++
+Appearance Anchor
+↓
+Character Lock / Replacement Workflow
+```
 
 ## ANCHOR-APP-01｜Appearance Anchor
 
@@ -109,6 +145,7 @@ The following anchor concepts require separate audit before registration:
 
 - Runtime State Anchor
 - Output Review Anchor
+- Alice Facial DNA Anchor, if future visual evidence requires a dedicated Alice face-specific anchor
 
 ## Governance Notes
 
