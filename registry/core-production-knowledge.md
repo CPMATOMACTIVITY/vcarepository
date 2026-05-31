@@ -178,9 +178,78 @@ Related Records:
 - VCA Test Case Protocol
 - Latent Pollution Research
 
+## RESEARCH-00003｜Latent Pollution Research
+
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-latent-pollution-research.md`
+Source Audit: `audits/2026-05-31-latent-pollution-research-audit.md`
+
+Definition:
+
+Latent Pollution Research investigates unwanted carryover from prior visual patterns, reference influence, style influence, or generation history into a new output.
+
+Boundary:
+
+Latent Pollution Research is not normal artistic consistency, deliberate style continuity, approved character DNA preservation, approved VCAVS consistency, or intentional reference use.
+
+Candidate Symptoms:
+
+- previous subject elements returning
+- old mecha / costume / texture DNA remaining
+- style residue after reset
+- unwanted motif carryover
+- character face similarity across unrelated subjects
+- reference influence overpowering current intent
+- visual pattern contamination between tests
+
+Related Records:
+
+- Character Lock Research
+- Replacement Workflow Research
+- Drift-resistant Runtime
+- Character Registry
+- Anchor Registry
+- VCA Test Case Protocol
+- Independent Comparative Generation
+
+## RESEARCH-00004｜Replacement Workflow Research
+
+Status: Register / not Freeze
+Source RFC: `rfcs/RFC-20260531-replacement-workflow-research.md`
+Source Audit: `audits/2026-05-31-replacement-workflow-research-audit.md`
+
+Definition:
+
+Replacement Workflow Research investigates the conditions under which replacement succeeds, fails, or becomes diluted by existing latent, composition, style, or reference influence.
+
+Boundary:
+
+Replacement Workflow Research is not Character DNA Anchor itself, Appearance Anchor itself, simple editing instruction, VCAVS package, VCL code, or general image editing.
+
+Candidate Failure Modes:
+
+- target character not replacing original subject
+- identity diluted by original latent structure
+- old pose / face / costume residue remaining
+- replacement succeeds only partially
+- multi-person scenes weakening character lock
+- composition inheritance hiding true replacement weakness
+- replacement output becoming a hybrid rather than the intended subject
+
+Related Records:
+
+- Character Lock Research
+- Latent Pollution Research
+- Character Registry
+- Anchor Registry
+- Drift-resistant Runtime
+- VCA Test Case Protocol
+- Independent Comparative Generation
+- Shared Composition Collapse Prevention
+
 ## Current Follow-up
 
 - Conduct final Freeze review for Freeze Candidate records individually.
 - Add structured test evidence for HSD and HF before any Freeze promotion.
-- Re-audit Character Lock Research after structured character replacement tests are recorded.
+- Re-audit Character Lock Research, Latent Pollution Research, and Replacement Workflow Research after structured replacement tests are recorded.
 - Maintain item-by-item audit for future status changes.
