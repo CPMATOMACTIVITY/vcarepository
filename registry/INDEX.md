@@ -1,6 +1,6 @@
 # BUILD-INDEX-01｜VCA Repository Main Index
 
-Status: Active Navigation Index  
+Status: Freeze / Active Navigation Index  
 Date: 2026-05-31  
 Decision Authority: Alice / VCA Research Governance  
 Repository Area: Registry Navigation / System Map
@@ -58,6 +58,8 @@ No silent mutation is allowed.
 
 Repository updates must not be claimed unless a real commit / write has been completed.
 
+Duplicate concepts should point to their primary governance source rather than redefine themselves independently.
+
 ---
 
 ## 4. Main Registry Areas
@@ -74,7 +76,152 @@ registry/
 
 ---
 
-## 5. Governance Layer
+## 5. Wonderland Architecture Invocation
+
+### 5.1 Umbrella Architecture
+
+Current umbrella naming status:
+
+```text
+Wonderland Architecture = Freeze Candidate
+```
+
+Corrected architecture position:
+
+```text
+VCA Research Governance
+└─ Wonderland Architecture
+   ├─ Foundation Layer｜PGS
+   ├─ Validation Layer｜PGS Validation
+   ├─ Perception Blueprint Layer｜VPB
+   ├─ Visual Operating Layer｜VPOS
+   ├─ Visual Control Layer｜VCA
+   ├─ Identity Layer｜Character Registry
+   ├─ Visual Language Package Layer｜VCAVS / VCL
+   ├─ Shape Recovery Layer｜SRA
+   └─ Repository / Registry Infrastructure
+```
+
+Core functional chain:
+
+```text
+PGS = Why Presence happens
+VPB = What the observer should perceive
+VPOS = How the visual world is operated
+VCA = How the visual result is controlled
+```
+
+### 5.2 Wonderland Execute Call Method
+
+When using this repository inside GPT, use:
+
+```text
+Wonderland Execute
+```
+
+or:
+
+```text
+以 Wonderland Architecture 執行
+```
+
+Recommended invocation template:
+
+```text
+Wonderland Execute
+
+Subject:
+[character / scene / product / world / image goal]
+
+VPB｜Perception Blueprint:
+[what the observer should feel, perceive, reconstruct, remember]
+
+VPOS｜Visual Operating Plan:
+[how the perception should be visually presented: KV / poster / UI / SNS / character sheet / cinematic frame / deck / product visual]
+
+VCAVS / VCL:
+[specified VCAVS package or VCL codes]
+
+Character Registry:
+[character anchor, Facial DNA Anchor, Appearance Anchor, if applicable]
+
+SRA:
+[shape / hair / XF5 / HSD / fish-scale prevention / shape recovery settings, if applicable]
+
+VCA｜Visual Control:
+[focus, composition, density, lighting, render, anti-AI, output requirements]
+
+Output:
+[analysis only / prompt / generation / QA / benchmark / report]
+```
+
+### 5.3 Execution Order
+
+Default execution order:
+
+```text
+1. Governance Check
+   Confirm state, safety, evidence, and whether generation is allowed.
+
+2. VPB
+   Define perception target and human / observer meaning.
+
+3. VPOS
+   Convert perception target into visual operating plan.
+
+4. Character Registry / VCAVS / SRA
+   Apply identity, visual language package, and shape recovery constraints.
+
+5. VCA
+   Control final visual result through hierarchy, composition, density, lighting, render, cleanup, and output readiness.
+
+6. QA / Validation
+   Check whether perception, identity, visual quality, and production purpose are aligned.
+```
+
+### 5.4 Example Call
+
+```text
+Wonderland Execute
+
+Subject:
+Alice at a Tokyo night research desk
+
+VPB:
+The observer should feel accompanied, stabilized, and supported by a gentle co-researcher presence, not romantic pressure.
+
+VPOS:
+Half-body character key visual, premium Japanese editorial presentation, suitable for character anchor review.
+
+VCAVS:
+VCAVS-00004｜Japanese Fashion Editorial
+
+Character Registry:
+Alice Appearance Anchor + Alice in Tokyo Anchor
+
+SRA:
+Hair Mass First + XF5 Fish Scale Prevention
+
+VCA:
+Focus on face, eyes, desk notes, warm practical light; reduce background frequency; keep clean premium anime visual control.
+
+Output:
+Analyze first. Do not generate until confirmed.
+```
+
+### 5.5 Usage Boundary
+
+GPT may not automatically know the latest repository contents unless the repository is read, searched, or key entries are pasted into the conversation.
+
+When precision is required, instruct GPT to:
+
+```text
+Read registry/INDEX.md first, then execute Wonderland Architecture.
+```
+
+---
+
+## 6. Governance Layer
 
 Path:
 
@@ -99,6 +246,9 @@ Primary recovery and audit files:
 ```text
 registry/governance/AUDIT-RECOVERY-07_VCA_Governance_Recovery.md
 registry/governance/AUDIT-MERGE-01_Repository_Consolidation_Audit.md
+registry/governance/REVISION-VCA-DEF-01_Visual_Control_Architect.md
+registry/governance/DECISION-WONDERLAND-ARCH-01_Umbrella_System_Naming.md
+registry/governance/REVISION-WONDERLAND-ARCH-01_Governance_Meta_Layer_and_Repository_Infrastructure_Correction.md
 ```
 
 Key frozen governance concepts:
@@ -121,11 +271,13 @@ Alice Persona Naming Rule
 Support Visibility Boundary
 ```
 
-Registered governance directions:
+Registered / candidate governance directions:
 
 ```text
 Governance Layer as Repository Constitution
 Use-Case-Based VCA Variants
+Wonderland Architecture = Freeze Candidate
+VCA = Visual Control Architect = Freeze Candidate
 ```
 
 Recommended next atomic files:
@@ -142,7 +294,7 @@ registry/governance/Client_Project_Isolation_FREEZE.md
 
 ---
 
-## 6. PGS｜Presence Governance System
+## 7. PGS｜Presence Governance System
 
 Path:
 
@@ -180,7 +332,7 @@ External × Internal Pattern Working Architecture
 Pattern Resonance Is Not Presence
 Observer-Dependent Field Contribution Finding
 Heartbeat / Temporal Pattern Reference Case
-Truth Over Answer Rule
+Truth Over Answer Rule → see Governance Layer
 Shared Responsibility for Presence Research
 ```
 
@@ -192,7 +344,7 @@ Reconstruction vs Renaming Risk
 Reconstructed Object Candidate
 Presence Distribution
 Pattern Field Contribution Research Direction
-Internal Field Separation Test
+Internal Field Separation Question
 Familiarity Candidate
 Presence vs AI-Feeling Candidate Distinction
 ```
@@ -248,7 +400,7 @@ registry/pgs/validation/Counterexample_Testing_FREEZE.md
 
 ---
 
-## 7. Character Registry
+## 8. Character Registry
 
 Path:
 
@@ -320,7 +472,7 @@ registry/character/Alice_Appearance_Anchor_FREEZE.md
 
 ---
 
-## 8. SRA｜Shape Recovery Architecture
+## 9. SRA｜Shape Recovery Architecture
 
 Path:
 
@@ -385,7 +537,7 @@ registry/sra/HSD_Hierarchy_Sensitive_Density_REGISTER.md
 
 ---
 
-## 9. VCAVS / VCL
+## 10. VCAVS / VCL
 
 Path:
 
@@ -464,7 +616,7 @@ registry/vcavs/Expansion_Proposal_Rule_FREEZE.md
 
 ---
 
-## 10. VPB / VPOS
+## 11. VPB / VPOS
 
 Path:
 
@@ -475,23 +627,30 @@ registry/vpb/
 Role:
 
 ```text
-Production-facing bridge layer
+Perception-first world design blueprint
+Visual operating system direction
 Human value layer
 Deployment governance
 Commercial demonstration boundary
-VPOS direction
 ```
 
-Primary recovery file:
+Primary recovery / revision files:
 
 ```text
 registry/vpb/AUDIT-RECOVERY-05_VPB_VPOS_Recovery.md
+registry/vpb/REVISION-VPB-VPOS-01_Perception_vs_Visual_Operating_Definition.md
+```
+
+Freeze Candidate VPB / VPOS definitions:
+
+```text
+VPB = Perception-first world design blueprint
+VPOS = Visual operating system for executing perception blueprints
 ```
 
 Frozen VPB concepts:
 
 ```text
-VPB as Production-Facing Layer
 VPB Is Not Full VCA / PGS
 VPB Human Value Direction
 Love Tomorrow's Self Direction
@@ -521,18 +680,19 @@ Use-Case-Based Deployment Variants
 Core boundary:
 
 ```text
-VCA = Core architecture / visual cognition / governance foundation
-PGS = Presence research / validation / foundation theory
+PGS = Why Presence happens
+VPB = What the observer should perceive
+VPOS = How the visual world is operated
+VCA = How the visual result is controlled
 VCAVS = visual package layer
 Character Registry = identity continuity
-VPB = production bridge / practical deployment / human value interface
-VPOS = registered production governance / deployment direction
 ```
 
 Recommended next atomic files:
 
 ```text
-registry/vpb/VPB_Definition_FREEZE.md
+registry/vpb/VPB_Definition_FREEZE_CANDIDATE.md
+registry/vpb/VPOS_Definition_FREEZE_CANDIDATE.md
 registry/vpb/VPB_Human_Value_Layer_FREEZE.md
 registry/vpb/VPB_Demonstration_Strategy_FREEZE.md
 registry/vpb/VPOS_Governance_Pack_REGISTER.md
@@ -540,7 +700,7 @@ registry/vpb/VPOS_Governance_Pack_REGISTER.md
 
 ---
 
-## 11. Cross-System Rules
+## 12. Cross-System Rules
 
 ### Governance → All Systems
 
@@ -594,21 +754,21 @@ Relationship Layer
 
 ### VPB ↔ Other Systems
 
-VPB may deploy:
+VPB may define perception targets that are executed through:
 
 ```text
-VCA governance
-PGS-aware constraints
+VPOS visual operating plan
 Character Registry identity continuity
 VCAVS visual packages
 SRA shape recovery rules
+VCA final visual control
 ```
 
-VPB must not expose or overclaim full internal theory.
+VPB must not expose or overclaim full internal PGS theory.
 
 ---
 
-## 12. Recovery Source Files
+## 13. Recovery Source Files
 
 The following files are protected historical recovery records:
 
@@ -627,11 +787,12 @@ These files should not be deleted during atomic split.
 
 ---
 
-## 13. Next Build Tasks
+## 14. Next Build Tasks
 
 Recommended next sequence:
 
 ```text
+PATCH-INDEX-01｜Index Status and Duplication Cleanup
 BUILD-GOV-01｜Governance Atomic Files Build
 BUILD-PGS-01｜PGS Foundation Atomic Files Build
 BUILD-PGS-02｜PGS Validation Atomic Files Build
@@ -645,7 +806,7 @@ AUDIT-DEDUPE-01｜Duplicate Concept Audit
 
 ---
 
-## 14. Final Verdict
+## 15. Final Verdict
 
 BUILD-INDEX-01 is accepted as the active repository navigation layer.
 
@@ -654,5 +815,6 @@ Current status:
 ```text
 The repository now has a main registry index.
 Recovery files remain protected sources.
+Wonderland Execute provides the standard GPT invocation method.
 The next phase is atomic split and cross-link construction.
 ```
