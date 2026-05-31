@@ -87,6 +87,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 
 - `templates/rfc-template.md` — RFC template.
 - `templates/audit-log-template.md` — audit log template.
+- `templates/freeze-review-template.md` — Freeze Review template for item-by-item Freeze decisions.
 
 ## Current Frozen Baselines
 
@@ -181,9 +182,11 @@ Individual character entries require separate Candidate / RFC and audit before r
 
 Batch operations are allowed only when each item keeps its own ID, status, RFC, audit, boundary, risk, and source references. Freeze decisions remain item-by-item.
 
+Freeze Review must use `templates/freeze-review-template.md` and must remain item-by-item.
+
 ## Next Recommended Work
 
 1. Google Sheets sync using batch update only.
-2. Freeze Review for Fish Scale / Detail Hierarchy / Commercial Delivery after dedicated review.
+2. Freeze Review for Fish Scale / Detail Hierarchy / Commercial Delivery using the Freeze Review template.
 3. Latent Pollution / Replacement Workflow records.
 4. VCA Test Case Protocol / ICG / SCC backfill.
