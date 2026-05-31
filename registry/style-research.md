@@ -511,174 +511,172 @@ The research must not be used as a shortcut to imitate a specific living artist.
 
 ---
 
-## STYLE-RESEARCH-00004｜Decorative Mythic Ink Portrait
+## STYLE-RESEARCH-00004｜Historical Ink and Wash
 
 Status: Secondary Style Discovery / Register / not Freeze
-Source Conversation: `2026-05-31｜Yu Taijun Japanese Prestige Style Test`
+Source Conversation: `2026-05-31｜Yu Taijun / Mu Guiying Japanese Prestige Style Test`
 Parent Research: `STYLE-RESEARCH-00003｜Shape Discipline and Fantasy Drift Research`
+Merged From: `STYLE-RESEARCH-00004｜Decorative Mythic Ink Portrait`, `STYLE-RESEARCH-00005｜Ink-Wash Heroic Character Poster`
 
 ## Definition
 
-Decorative Mythic Ink Portrait is a decorative mythic portrait style that transforms historical or legendary figures into icon-like illustrated character entries. It uses parchment-like space, ink linework, muted gold ornament, calligraphic decoration, and restrained mythic atmosphere.
+Historical Ink and Wash is a culturally rooted commercial visual style that uses ink rhythm, paper-space composition, limited mineral color, calligraphic structure, brush energy, and historical-cultural atmosphere to create premium visuals across character, architecture, object, poster, editorial, cultural branding, and IP subjects.
 
-This style is not strict historical realism and should not be treated as a character DNA solution. It is useful when the goal is to present a figure as a mythic-cultural icon, legendary record, artbook portrait, or prestige character chronicle.
+It is not limited to historical characters, martial subjects, or mythic portraiture. It may support mythic portrait visuals, heroic poster visuals, heritage posters, artbook covers, cultural packaging, game event visuals, editorial design, architectural culture posters, and premium cultural IP communication.
 
 ## Core Principle
 
 ```text
-Mythic Icon Presence through Paper Space and Ornament Restraint
+Historical-cultural atmosphere through ink rhythm, paper space, and controlled visual restraint
 ```
 
-The style succeeds when the figure reads as a calm mythic icon within a designed paper field. Background space should feel like a designed manuscript or character chronicle, not a literal scene.
+The style succeeds when ink, paper, calligraphic rhythm, limited color, and cultural atmosphere support the subject rather than replace it with generic ink-wash decoration.
 
-## Visual Features
+## Mode A｜Mythic Portrait Mode
+
+Mythic Portrait Mode presents a subject as a calm mythic-cultural icon within a designed paper field. It is useful for legendary figures, elder authority, divine figures, cultural symbols, heritage objects, and artbook chronicle presentation.
+
+Visual behavior:
 
 - parchment or beige paper atmosphere
 - ink linework and fine illustrative contour
 - muted gold, black, brown, and mineral accent colors
-- calm frontal or three-quarter character presentation
+- calm frontal or three-quarter presentation
 - icon-like dignity rather than action posing
 - decorative but restrained calligraphy / seal / manuscript elements
 - low literal background depth
-- mythic or ceremonial costume bias
+- mythic or ceremonial atmosphere
 
-## Best Use
-
-Decorative Mythic Ink Portrait may support:
-
-- mythic authority figures
-- elder rulers
-- divine women
-- legendary cultural characters
-- artbook covers
-- character chronicles
-- historical figures intentionally treated as mythic icons
-
-## Risks
-
-- High Fantasy Drift risk.
-- Historical realism may be weakened.
-- Military or political realism may become overly sacred or ceremonial.
-- Strong action identity may be softened.
-- Character DNA may be replaced by generic mythic beauty or holy authority.
-- Ornament and calligraphic decoration may become surface noise.
-
-## VCAVS Notes
-
-This style may pass commercial polish while failing archetype integrity. It should be evaluated separately from character DNA.
-
-Suggested risk profile:
+Risk profile:
 
 ```text
-Fantasy Drift: High
-Character Identity Risk: Medium to High
+Fantasy / Mythic Drift: High
+Subject Identity Risk: Medium to High
 Shape Discipline: Medium
 Commercial Polish: High
 Historical Realism: Low to Medium
 ```
 
-## Boundary
+## Mode B｜Heroic Poster Mode
 
-Decorative Mythic Ink Portrait is not:
+Heroic Poster Mode uses ink-wash energy, black-white-red contrast, weapon-led or object-led composition, and simplified paper-space background to present a subject with stronger impact and commercial readability.
 
-- Shape Discipline itself
-- a named artist style
-- strict historical character fidelity
-- military action illustration
-- generic ink-wash style
-- VCAVS package
-- VCL code
+This mode is not limited to warriors. Weapon-led composition may generalize into object-led, architecture-led, vehicle-led, mascot-led, or product-led silhouette systems when the subject has a strong primary visual axis.
 
-## Current Follow-up
-
-- Validate with mythic authority figures and elder sovereign figures.
-- Avoid using for characters whose main appeal requires strong action identity unless combined with archetype lock.
-- Audit whether it can later become a governed style package after more examples.
-
----
-
-## STYLE-RESEARCH-00005｜Ink-Wash Heroic Character Poster
-
-Status: Secondary Style Discovery / Register / not Freeze
-Source Conversation: `2026-05-31｜Mu Guiying Shape Discipline Recovery Test`
-Parent Research: `STYLE-RESEARCH-00003｜Shape Discipline and Fantasy Drift Research`
-
-## Definition
-
-Ink-Wash Heroic Character Poster is a heroic character poster style using ink-wash energy, black-white-red contrast, weapon-led composition, and simplified paper-space background to present historical warriors as premium commercial character visuals.
-
-It is more action-readable and commercially direct than Decorative Mythic Ink Portrait, but it still requires strong archetype locking because ink-wash brushwork and decorative energy can hide identity weakness.
-
-## Core Principle
-
-```text
-Heroic Readability through Ink Energy, Weapon Axis, and Limited Color Impact
-```
-
-The style succeeds when the character reads first as a hero archetype, with the weapon participating in silhouette and composition. Brush energy should support the figure rather than replace shape clarity.
-
-## Visual Features
+Visual behavior:
 
 - white or pale paper-space background
-- black, white, and red as primary impact colors
-- weapon-led vertical or diagonal composition
-- ink-wash brush energy and limited flying marks
-- character-centered commercial poster framing
-- simplified background rather than literal battlefield depth
-- heroic stance, military gaze, or commander presence
-- moderate armor / costume detail with risk of segmentation overload
+- black, white, and red or limited mineral colors as primary impact colors
+- weapon-led, object-led, architecture-led, or vertical / diagonal axis composition
+- ink-wash brush energy with controlled flying marks
+- subject-centered commercial poster framing
+- simplified background rather than literal scene depth
+- strong stance, strong silhouette, or strong cultural object dominance
+- moderate detail with risk of segmentation overload
 
-## Best Use
-
-Ink-Wash Heroic Character Poster may support:
-
-- military heroines
-- martial heroes
-- spear / sword / polearm characters
-- Chinese historical action IP
-- mobile game event visuals
-- SNS character promotion
-- premium character poster tests
-
-## Risks
-
-- AI Brush Noise risk.
-- Hair strands may become overactive.
-- Armor segmentation may become too dense.
-- Weapon may remain a prop instead of an identity axis.
-- Character may drift into generic anime heroine.
-- Ink splashes may simulate energy without improving silhouette or archetype.
-
-## VCAVS Notes
-
-This style may produce strong commercial impact but needs archetype and hero-object checks.
-
-Suggested risk profile:
+Risk profile:
 
 ```text
-Fantasy Drift: Medium
-Character Identity Risk: Medium
+Fantasy / Archetype Drift: Medium
+Subject Identity Risk: Medium
 Shape Discipline: Medium
 Commercial Polish: Medium to High
-Hero Object Dependency: High
+Primary Object Dependency: High
 AI Brush Noise Risk: Medium to High
 ```
 
+## Potential Future Modes
+
+Future validation may add:
+
+```text
+Mode C｜Cultural Poster Mode
+Mode D｜Architecture / Heritage Mode
+Mode E｜Object / Product Chronicle Mode
+```
+
+These modes should not be added as governed subtypes until more examples exist.
+
+## Visual Features
+
+Historical Ink and Wash may include:
+
+- ink rhythm and wash atmosphere
+- paper-space composition
+- limited mineral color palette
+- calligraphic structure
+- restrained seal / manuscript / typography elements
+- brush energy used as composition support
+- simplified literal background depth
+- cultural atmosphere before literal realism
+- subject-first readability
+
+## Best Use
+
+Historical Ink and Wash may support:
+
+- historical or mythic characters
+- martial heroes and heroines
+- cultural architecture and heritage locations
+- symbolic objects and premium products
+- cultural IP posters
+- artbook and editorial covers
+- game event visuals
+- museum-style commercial communication
+- traditional culture branding
+
+## Risks
+
+- Surface Ink Noise.
+- Cultural Ornament Overload.
+- Subject Identity Loss.
+- Brush Energy Overuse.
+- Paper Texture Cliche.
+- Calligraphy Decoration Drift.
+- Generic mythic-cultural atmosphere replacing the intended subject.
+- Mistaking ink-wash surface effects for structural shape control.
+
+## VCAVS Notes
+
+Historical Ink and Wash may pass commercial polish while failing subject identity. It should be evaluated separately from character DNA, architecture fidelity, object identity, or brand identity.
+
+Suggested future checks:
+
+```text
+Subject Identity Check
+Archetype / Subject Drift Detection
+Surface Ink Noise Check
+Primary Object / Axis Integration Check
+Cultural Ornament Density Check
+Brush Energy Support Check
+```
+
+These checks require separate Candidate / RFC / Audit before becoming VCAVS entries.
+
 ## Boundary
 
-Ink-Wash Heroic Character Poster is not:
+Historical Ink and Wash is not:
 
 - Shape Discipline itself
-- full historical realism
-- generic wuxia ink style
 - a named artist style
+- strict historical realism
+- generic wuxia ink style
+- generic Chinese ink filter
 - VCAVS package
 - VCL code
 - character DNA anchor
+- architecture fidelity system
+- brand identity system
+
+## Relationship to Shape Discipline and Fantasy Drift Research
+
+Historical Ink and Wash is a style research entry. Shape Discipline and Fantasy Drift Research is the broader control research that explains why this style may succeed or fail.
+
+Historical Ink and Wash should use Shape Discipline when subject identity, silhouette, mass hierarchy, or commercial readability are important. However, it can intentionally allow mythic drift when the brief requires mythic-cultural transformation.
 
 ## Current Follow-up
 
-- Validate with additional military heroines and polearm / sword archetypes.
-- Test whether weapon-as-axis can be stabilized without increasing brush noise.
-- Audit whether Hero Object Integration should become a separate VCL or VCAVS item.
-- Monitor whether face design drifts into modern anime beauty and weakens historical weight.
+- Validate with non-character subjects, especially architecture, heritage locations, symbolic objects, and cultural products.
+- Test whether Mode B can stabilize object-led or architecture-led compositions without increasing brush noise.
+- Audit whether Historical Ink and Wash should later become a governed style package.
+- Keep subject identity evaluation separate from style pass / fail.
