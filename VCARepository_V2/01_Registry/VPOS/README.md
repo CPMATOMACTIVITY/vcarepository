@@ -1,0 +1,1 @@
+VPOS owner namespace. Registry records only.
