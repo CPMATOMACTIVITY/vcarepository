@@ -44,6 +44,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
 - `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes frozen Fish Scale, Detail Hierarchy, Commercial Delivery, plus HSD, HF, Character Lock, Latent Pollution, and Replacement Workflow records.
 - `registry/validation-protocols.md` — Validation Protocols Registry. Includes frozen VCA Test Case Protocol, ICG, and SCC.
+- `registry/control-layers/HSD-REG-001-hair-silence-density-system-registry-entry.md` — HSD / Hair Silence Density System control-layer registry entry. Status: Register; source module Status: Freeze.
 
 ### RFCs
 
@@ -175,6 +176,10 @@ Frozen baseline packages:
 - VCAVS-00007｜Premium SSR Character Poster = C1 + C3 + C4 + D3 + X5
 - VCAVS-00008｜Healthy Sexy = B2 + B5 + E1 + F2 + G2 + X3
 
+### Control Layers
+
+- VCA-HSD｜Hair Silence Density System — `control-layers/density-silence/vca-hsd-hair-silence-density-system.md`. Status: Freeze. Registry entry: `registry/control-layers/HSD-REG-001-hair-silence-density-system-registry-entry.md`.
+
 ### Core Production Knowledge Freeze
 
 - ARTIFACT-00001｜Fish Scale Artifact
@@ -223,6 +228,7 @@ Frozen baseline packages:
 - RT-PD-01｜Paper Doll Runtime
 - RT-LS-01｜Long Skirt Runtime
 - RT-SH-01｜Shoe Runtime
+- HSD-REG-001｜Hair Silence Density System Registry Entry
 
 ## Test Records
 
@@ -283,9 +289,10 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. HSD-REG-001｜Hair Silence Density System Registry Entry.
-2. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
-3. Update README to reference repository governance freeze rules and transitional folder status.
-4. Add visual examples / benchmark references for SRA Family.
-5. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
-6. Google Sheets sync remains paused until write stability improves.
+1. Add correction note to `research/VCA/XF/XF-Validation-Arc2.md` for HSD meaning.
+2. Consider CONTROL-REG-001｜Control Layer Registry.
+3. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
+4. Update README to reference repository governance freeze rules and transitional folder status.
+5. Add visual examples / benchmark references for SRA Family.
+6. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
+7. Google Sheets sync remains paused until write stability improves.
