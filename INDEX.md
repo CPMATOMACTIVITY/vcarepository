@@ -31,6 +31,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `governance/repository-structure-and-naming-governance.md` — repository folder structure, naming hierarchy, INDEX-first rule, terminology collision governance, phenomenon/naming separation, and historical registry protection. Status: FREEZE.
 - `governance/GOV-LIFE-001-repository-lifecycle-governance-consolidation.md` — lifecycle semantics consolidation across Candidate / Audit / Register / Freeze / Canon / Archive. Status: Register.
 - `governance/GOV-NGS-001-namespace-governance-consolidation.md` — namespace governance consolidation, prefix ownership, abbreviation collision rules, alias governance, and HSD collision handling. Status: Register.
+- `governance/GOV-NGS-002-prefix-registry-and-alias-table.md` — prefix registry, namespace owner domains, alias table, and reserved/high-risk prefix tracking. Status: Register.
 
 ### Registry
 
@@ -166,7 +167,7 @@ Frozen baseline packages:
 - VCAVS-00001｜Tokyo Gravure = B5 + E3 + F2 + G2 + X5
 - VCAVS-00002｜Japanese Summer Cinema = A1 + E3 + F1 + G3 + X4
 - VCAVS-00003｜Anime Gravure Cinema = A3 + B3 + E3 + F2 + G2 + X5
-- VCAVS-00004｜Japanese Fashion Editorial = B2 + D1 + F3 + G3
+- VCAVS-00004｜Japanese Fashion Editorial = B2 + D1 + F3 + G3 + X4
 - VCAVS-00005｜Cinematic Documentary = A4 + E1 + F5 + G1 + X2
 - VCAVS-00006｜Tokyo Night Gravure = A5 + B3 + E5 + F4 + G4 + X5
 - VCAVS-00007｜Premium SSR Character Poster = C1 + C3 + C4 + D3 + X5
@@ -280,10 +281,10 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. GOV-NGS-002｜Prefix Registry and Alias Table.
-2. CANON-AUDIT-001｜Repository Canon Status Reconciliation.
-3. HSD-REG-001｜Hair Silence Density System Registry Entry.
-4. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
+1. CANON-AUDIT-001｜Repository Canon Status Reconciliation.
+2. HSD-REG-001｜Hair Silence Density System Registry Entry.
+3. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
+4. Decide final name for Hero Shape phenomenon: HSC vs VSH vs HSL/VHL.
 5. Update README to reference repository governance freeze rules and transitional folder status.
 6. Add visual examples / benchmark references for SRA Family.
 7. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
