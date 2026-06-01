@@ -30,6 +30,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `governance/archive-policy.md` — archive and inactive-record handling. Status: Register / not Freeze.
 - `governance/repository-structure-and-naming-governance.md` — repository folder structure, naming hierarchy, INDEX-first rule, terminology collision governance, phenomenon/naming separation, and historical registry protection. Status: FREEZE.
 - `governance/GOV-LIFE-001-repository-lifecycle-governance-consolidation.md` — lifecycle semantics consolidation across Candidate / Audit / Register / Freeze / Canon / Archive. Status: Register.
+- `governance/GOV-NGS-001-namespace-governance-consolidation.md` — namespace governance consolidation, prefix ownership, abbreviation collision rules, alias governance, and HSD collision handling. Status: Register.
 
 ### Registry
 
@@ -277,9 +278,10 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. GOV-NGS-001｜Namespace Governance Consolidation.
-2. HSD-AUDIT-ROOT-001｜Original HSD Definition Audit.
-3. Update README to reference repository governance freeze rules and transitional folder status.
-4. Add visual examples / benchmark references for SRA Family.
-5. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
-6. Google Sheets sync remains paused until write stability improves.
+1. HSD-AUDIT-ROOT-001｜Original HSD Definition Audit.
+2. CONTENT-AUDIT-001｜Repository Content Layer Audit.
+3. GOV-NGS-002｜Prefix Registry and Alias Table.
+4. Update README to reference repository governance freeze rules and transitional folder status.
+5. Add visual examples / benchmark references for SRA Family.
+6. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
+7. Google Sheets sync remains paused until write stability improves.
