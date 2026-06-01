@@ -1,0 +1,1 @@
+VCAVS owner namespace. Registry records only.
