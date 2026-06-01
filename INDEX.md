@@ -108,6 +108,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/FS-AUDIT-002-governance-folder-consolidation-audit.md` — Governance folder consolidation audit. Status: Register.
 - `audits/FS-ALIAS-001-legacy-path-alias-policy.md` — Legacy path alias policy. Status: Register.
 - `audits/HSD-AUDIT-ROOT-001-original-hsd-definition-audit.md` — Original HSD definition audit. Status: Register.
+- `audits/CONTENT-AUDIT-001-repository-content-layer-audit.md` — Repository content layer audit. Status: Register.
 
 ### Freeze Reviews
 
@@ -165,7 +166,7 @@ Frozen baseline packages:
 - VCAVS-00001｜Tokyo Gravure = B5 + E3 + F2 + G2 + X5
 - VCAVS-00002｜Japanese Summer Cinema = A1 + E3 + F1 + G3 + X4
 - VCAVS-00003｜Anime Gravure Cinema = A3 + B3 + E3 + F2 + G2 + X5
-- VCAVS-00004｜Japanese Fashion Editorial = B2 + D1 + F3 + G3 + X4
+- VCAVS-00004｜Japanese Fashion Editorial = B2 + D1 + F3 + G3
 - VCAVS-00005｜Cinematic Documentary = A4 + E1 + F5 + G1 + X2
 - VCAVS-00006｜Tokyo Night Gravure = A5 + B3 + E5 + F4 + G4 + X5
 - VCAVS-00007｜Premium SSR Character Poster = C1 + C3 + C4 + D3 + X5
@@ -279,10 +280,10 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. CONTENT-AUDIT-001｜Repository Content Layer Audit.
-2. GOV-NGS-002｜Prefix Registry and Alias Table.
-3. Consider HSD-REG-001｜Hair Silence Density System Registry Entry.
-4. Add correction note to `research/VCA/XF/XF-Validation-Arc2.md` if approved.
+1. GOV-NGS-002｜Prefix Registry and Alias Table.
+2. CANON-AUDIT-001｜Repository Canon Status Reconciliation.
+3. HSD-REG-001｜Hair Silence Density System Registry Entry.
+4. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
 5. Update README to reference repository governance freeze rules and transitional folder status.
 6. Add visual examples / benchmark references for SRA Family.
 7. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
