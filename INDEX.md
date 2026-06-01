@@ -283,11 +283,9 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. Add header note to `vca/canon/graphic-native-canon-v1.md`.
-2. Update `registry/canon.md` with Canon Scope requirement.
-3. HSD-REG-001｜Hair Silence Density System Registry Entry.
-4. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
-5. Update README to reference repository governance freeze rules and transitional folder status.
-6. Add visual examples / benchmark references for SRA Family.
-7. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
-8. Google Sheets sync remains paused until write stability improves.
+1. HSD-REG-001｜Hair Silence Density System Registry Entry.
+2. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
+3. Update README to reference repository governance freeze rules and transitional folder status.
+4. Add visual examples / benchmark references for SRA Family.
+5. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
+6. Google Sheets sync remains paused until write stability improves.
