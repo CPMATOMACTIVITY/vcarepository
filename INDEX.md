@@ -24,6 +24,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 ### Governance
 
 - `governance/vcl-vcavs-governance.md` — VCL / VCAVS terminology stability, registry add/remove rules, expansion proposal rule, batch guideline, and no silent mutation rule.
+- `governance/zero-latent-vcavs-admission-rule.md` — Zero Latent VCAVS Admission Rule. Status: Candidate Governance Rule.
 - `governance/google-sheets-quota-handling.md` — GitHub-first rule, Google Sheets as index/dashboard, and batch sync policy.
 - `governance/google-sheets-sync-plan.md` — Google Sheets sync plan. Status: Register / not Freeze.
 - `governance/github-sheets-source-of-truth.md` — GitHub / Google Sheets source-of-truth rule. Status: Register / not Freeze.
@@ -35,9 +36,9 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 
 ### Registry
 
-- `registry/vcl-registry-v0.1.md` — VCL Category Registry and Numbered Code Registry v0.1. Status: FREEZE baseline / not Canon.
-- `registry/vcavs-package-registry-v0.1.md` — VCAVS Package Registry v0.1. Status: FREEZE baseline / not Canon.
-- `registry/style-research.md` — Style Research Registry. Includes SRA Family. Status: Register / not Freeze.
+- `registry/vcl-registry-v0.1.md` — VCL Category Registry and Numbered Code Registry v0.1. Includes P｜Premium Graphic as Register / not Freeze. Status: FREEZE baseline / not Canon.
+- `registry/vcavs-package-registry-v0.1.md` — VCAVS Package Registry v0.1. Includes VCAVS-FREEZE｜Premium Graphic Character Style. Status: FREEZE baseline / not Canon.
+- `registry/style-research.md` — Style Research Registry. Includes SRA Family and Premium Graphic Character Style Research. Status: Register / not Freeze.
 - `registry/research-hypothesis.md` — PGS research hypotheses. Includes AI-feeling, Observer Swap, Internal Field Separation, and Heartbeat Case. Status: Register / not Freeze.
 - `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze. Includes RT-PD-01, RT-LS-01.
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze. Includes Facial DNA Anchor.
@@ -83,6 +84,7 @@ Legacy benchmark paths retained as redirect stubs under `benchmarks/` and `SRA/b
 - `rfcs/RFC-20260531-vca-test-case-protocol.md` — VCA Test Case Protocol / ICG / SCC RFC. Status: Candidate; audited to Register / Freeze Candidate.
 - `rfcs/RFC-20260531-facial-dna-anchor.md` — Facial DNA Anchor RFC. Status: Candidate; audited to Register.
 - `rfcs/RFC-20260531-sra-family.md` — SRA Family RFC. Status: Candidate; audited to Register.
+- `rfcs/RFC-20260531-premium-graphic-vcl-vcavs-candidate.md` — Premium Graphic VCL / VCAVS Candidate RFC. Status: Candidate; audited through Register and Freeze path.
 
 ### Audits
 
@@ -125,6 +127,11 @@ Legacy benchmark paths retained as redirect stubs under `benchmarks/` and `SRA/b
 - `audits/CONTENT-AUDIT-001-repository-content-layer-audit.md` — Repository content layer audit. Status: Register.
 - `audits/CANON-AUDIT-001-repository-canon-status-reconciliation.md` — Repository canon status reconciliation audit. Status: Register.
 - `audits/CANON-AUDIT-002-graphic-native-canon-scope-audit.md` — Graphic Native canon scope audit. Status: Register.
+- `audits/2026-05-31-premium-graphic-vcl-category-audit.md` — Premium Graphic VCL category audit.
+- `audits/2026-05-31-premium-graphic-vcl-category-revision-audit.md` — Premium Graphic VCL category revision audit.
+- `audits/2026-05-31-premium-graphic-vcavs-revision-audit.md` — Premium Graphic VCAVS revision audit.
+- `audits/2026-05-31-premium-graphic-character-style-vcavs-register-audit.md` — Premium Graphic Character Style VCAVS register audit.
+- `audits/2026-05-31-premium-graphic-character-style-freeze-acceptance-audit.md` — Premium Graphic Character Style freeze acceptance audit. Decision: Freeze accepted.
 
 ### Freeze Reviews
 
@@ -134,6 +141,7 @@ Legacy benchmark paths retained as redirect stubs under `benchmarks/` and `SRA/b
 - `reviews/2026-05-31-vca-test-case-protocol-freeze-review.md` — VCA Test Case Protocol Freeze Review. Decision: Freeze.
 - `reviews/2026-05-31-independent-comparative-generation-freeze-review.md` — ICG Freeze Review. Decision: Freeze.
 - `reviews/2026-05-31-shared-composition-collapse-prevention-freeze-review.md` — SCC Freeze Review. Decision: Freeze.
+- `reviews/2026-05-31-premium-graphic-character-style-freeze-review.md` — Premium Graphic Character Style Freeze Review. Decision: Freeze.
 
 ### Tests
 
@@ -145,6 +153,7 @@ Legacy benchmark paths retained as redirect stubs under `benchmarks/` and `SRA/b
 - `tests/runs/2026-05-31-lp03a-texture-dna-carryover-run01.md` — LP-03A texture DNA carryover baseline.
 - `tests/runs/2026-05-31-lp03b-model-bias-texture-run01.md` — LP-03B model bias texture baseline.
 - `tests/runs/2026-05-31-lp03c-hf-texture-collapse-run01.md` — HF texture collapse baseline.
+- `tests/runs/2026-05-31-pg-frz-bench-01-mature-fashion-character.md` — Premium Graphic Mature Fashion Character Benchmark. Decision: Benchmark accepted.
 
 ### Root Cause Audits
 
@@ -173,6 +182,10 @@ Frozen baseline categories:
 - G｜Composition
 - X｜AI Decontamination
 
+Register / not Freeze extension categories:
+
+- P｜Premium Graphic
+
 ### VCAVS
 
 VCAVS = VCA Visual Style = Predefined VCL Package.
@@ -187,6 +200,7 @@ Frozen baseline packages:
 - VCAVS-00006｜Tokyo Night Gravure = A5 + B3 + E5 + F4 + G4 + X5
 - VCAVS-00007｜Premium SSR Character Poster = C1 + C3 + C4 + D3 + X5
 - VCAVS-00008｜Healthy Sexy = B2 + B5 + E1 + F2 + G2 + X3
+- VCAVS-FREEZE｜Premium Graphic Character Style = P1 + P2 + P3 + P4 + X5
 
 ### Control Layers
 
@@ -228,6 +242,12 @@ Frozen baseline packages:
 - GitHub / Google Sheets Source of Truth Rule
 - ANCHOR-FACE-DNA-01｜Facial DNA Anchor
 - STYLE-RESEARCH-00001｜SRA Family
+- STYLE-RESEARCH-00002｜Premium Graphic Character Style Research
+- P｜Premium Graphic
+- P1｜Shape Dominance Hierarchy
+- P2｜Limited Premium Palette
+- P3｜Flat Graphic Rendering
+- P4｜Graphic Surface Block
 - RESEARCH-00001｜HSD Research
 - RESEARCH-00002｜HF Research
 - RESEARCH-CHAR-00001｜Character Lock Research
@@ -252,10 +272,11 @@ Frozen baseline packages:
 - RUN-20260531-LP03A-001｜Texture DNA Carryover Historical Baseline
 - RUN-20260531-LP03B-001｜Model Bias Texture Historical Baseline
 - RUN-20260531-LP03C-001｜HF Texture Collapse Historical Baseline
+- PG-FRZ-BENCH-01｜Mature Fashion Character Benchmark
 
 ## Freeze Candidate Records
 
-None currently pending after 2026-05-31 Validation Protocol Freeze Reviews.
+None currently pending after 2026-05-31 Premium Graphic Character Style Freeze.
 
 ## Working Boundary
 
@@ -309,3 +330,4 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 6. Add visual examples / benchmark references for SRA Family.
 7. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
 8. Google Sheets sync remains paused until write stability improves.
+9. Start Graphic Mascot research only as a separate Style Research Candidate, not as a silent extension of Premium Graphic Character Style.
