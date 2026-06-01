@@ -1,5 +1,16 @@
 # Graphic Native Canon v1.0
 
+## Governance Scope Note
+
+Canon Scope: VCA Subsystem / Unreconciled with Repository Canon
+Repository Canon Status: Not listed in `registry/canon.md`
+Contains: Canon Principles + Semi-Canon + Frontier Research
+Related Audit: `audits/CANON-AUDIT-002-graphic-native-canon-scope-audit.md`
+
+This note does not demote or rewrite the original content. It clarifies that this file is not currently repository-wide Canon until repository Canon reconciliation is completed.
+
+---
+
 ## Status
 
 Canon phase established.
