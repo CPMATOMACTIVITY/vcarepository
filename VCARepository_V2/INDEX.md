@@ -1,16 +1,18 @@
 ---
-ID: RGA-MIG-003R-F2
-Title: V2 Index Update
+ID: RGA-MIG-004R-F2
+Title: V2 Master Index Wave 2 Update
 Owner: Governance
 Stage: Migration
 Type: INDEX
 Status: Freeze
-Version: 1.0
+Version: 2.0
 Created: 2026-06-01
 LastUpdated: 2026-06-01
 Related:
   - RGA-MIG-003R
   - RGA-MIG-003R-F1
+  - RGA-MIG-004R
+  - RGA-MIG-004R-F1
   - RGA-001
   - RGA-002
   - RGA-003
@@ -19,20 +21,22 @@ Related:
   - RGA-006
   - RGA-007
   - RGA-008
-Notes: VCARepository_V2 master index after Wave 1 migration and legacy mapping backfill.
+Notes: VCARepository_V2 master index after Wave 2 migration, legacy mapping backfill, and Wave 2 review.
 ---
 
 # VCARepository_V2｜Master Index
 
 ## Status
 
-Wave 1 Complete / Freeze
+```text
+Wave 2 Complete / Freeze
+```
 
 ## Purpose
 
 This index is the master navigation file for VCARepository_V2.
 
-It records the current V2 folder architecture, governance foundation, Wave 1 migrated systems, and remaining migration work.
+It records the current V2 folder architecture, governance foundation, completed pilots, Wave 1 migrated systems, Wave 2 migrated systems, legacy mapping status, and remaining migration work.
 
 ---
 
@@ -59,10 +63,10 @@ VCARepository_V2
 02_Research   = hypotheses, candidates, exploratory records
 03_Validation = tests, validations, controlled comparisons
 04_Benchmark  = repeatable benchmark cases
-05_Evidence   = visual proof, outputs, screenshots, raw evidence
+05_Evidence   = indexed evidence, outputs, worksheets, visual proof
 06_Report     = reports, reviews, audits, summaries
 07_Migration  = migration plans, logs, legacy mappings
-99_Archive    = deprecated, superseded, rejected, historical records
+99_Archive    = deprecated, superseded, rejected, historical, redirects
 ```
 
 ---
@@ -157,8 +161,6 @@ Legacy mapping backfill:
 
 ## 6. Wave 1A｜BSD
 
-Migrated registry records:
-
 ```text
 01_Registry/BSD/
 ├─ BSD-DEF-001.md
@@ -220,8 +222,6 @@ VCAVS = Package Layer / Reusable mapping preset
 
 ## 8. Wave 1C｜Character Registry Core
 
-Migrated records:
-
 ```text
 01_Registry/Character/
 ├─ README.md
@@ -245,8 +245,6 @@ Character cases and image evidence were not migrated in Wave 1.
 ---
 
 ## 9. Wave 1D｜Governance Atomic Records
-
-Migrated governance atomic records:
 
 ```text
 00_Governance/GOV-TRUTH-001.md
@@ -272,7 +270,231 @@ error handling
 
 ---
 
-## 10. Current Active Migration Documents
+## 10. Wave 2 Migration Status
+
+Wave 2 status:
+
+```text
+Completed / Freeze
+```
+
+Wave 2 review:
+
+```text
+07_Migration/RGA-MIG-004R.md
+```
+
+Wave 2 legacy mapping backfill:
+
+```text
+07_Migration/Legacy-Mapping/RGA-MIG-004R-F1-Wave2-Legacy-Mapping.md
+```
+
+---
+
+## 11. Wave 2A｜PGS Staged Migration
+
+PGS was migrated across multiple lifecycle layers instead of being collapsed into one fat registry file.
+
+### Registry Layer
+
+```text
+01_Registry/PGS/
+├─ PGS-DEF-001.md
+├─ PGS-BND-001.md
+├─ PGS-FOUNDATION-001.md
+└─ PGS-REG-001.md
+```
+
+### Research Layer
+
+```text
+02_Research/PGS/
+├─ PGS-OR-001.md
+├─ PGS-RO-001.md
+├─ PGS-PD-001.md
+├─ PGS-PFC-001.md
+├─ PGS-FAM-001.md
+└─ PGS-AIF-001.md
+```
+
+### Validation Layer
+
+```text
+03_Validation/PGS/
+├─ PGS-VAL-000.md
+├─ PGS-VAL-001.md
+├─ PGS-VAL-002.md
+├─ PGS-VAL-003.md
+├─ PGS-ECV-001.md
+├─ PGS-PFCV-001.md
+├─ PGS-FIELD-001.md
+├─ PGS-FAIL-001.md
+├─ PGS-TPV-001.md
+└─ PGS-SCORE-001.md
+```
+
+### Evidence Layer
+
+```text
+05_Evidence/PGS/
+├─ PGS-EVD-TEMPLATE-001.md
+├─ PGS-WORKSHEET-TEMPLATE-001.md
+├─ PGS-FAIL-LOG-TEMPLATE-001.md
+├─ PGS-OBSERVER-RESPONSE-TEMPLATE-001.md
+├─ PGS-EVD-PILOT-001.md
+└─ PGS-EVD-001-standalone-pattern-field-quantification-worksheet.md
+```
+
+Boundary:
+
+```text
+PGS is not Canon.
+Presence is not solved.
+Presence cannot be directly scored without validated method.
+```
+
+---
+
+## 12. Wave 2B｜VPB / VPOS
+
+### VPB Records
+
+```text
+01_Registry/VPB/
+├─ VPB-DEF-001.md
+├─ VPB-BND-001.md
+├─ VPB-HUM-001.md
+├─ VPB-REG-001.md
+└─ VPB-VPOS-REL-001.md
+```
+
+### VPOS Records
+
+```text
+01_Registry/VPOS/
+├─ VPOS-DEF-001.md
+├─ VPOS-BND-001.md
+└─ VPOS-REG-001.md
+```
+
+Relationship:
+
+```text
+PGS = Why Presence happens
+VPB = What the observer should perceive
+VPOS = How the visual world is operated
+VCA = How the visual result is controlled
+```
+
+Boundary:
+
+```text
+VPB and VPOS may work together, but they must not be merged.
+```
+
+---
+
+## 13. Wave 2C｜Benchmark Migration Architecture and SRA Pilot
+
+Benchmark migration architecture:
+
+```text
+07_Migration/RGA-MIG-004C.md
+07_Migration/RGA-MIG-004C-R.md
+```
+
+SRA benchmark pilot:
+
+```text
+04_Benchmark/SRA/
+├─ SRA-BM-01-seaside-golden-hour.md
+├─ SRA-BM-CAND-002A-cinema-beach-walk-hair-shape-priority.md
+└─ SRA-PG-02-daylight-shape-recovery.md
+```
+
+Benchmark legacy mapping:
+
+```text
+07_Migration/Legacy-Mapping/RGA-MIG-004C-F1-Benchmark-Legacy-Mapping.md
+```
+
+Layer distinction:
+
+```text
+04_Benchmark = repeatable case / scenario / expected observation
+03_Validation = test method / protocol
+05_Evidence = actual output / worksheet / observer response / visual proof
+01_Registry = system identity / boundary
+```
+
+---
+
+## 14. Wave 2D｜Evidence Indexing Strategy
+
+Strategy record:
+
+```text
+07_Migration/RGA-MIG-004D.md
+```
+
+Evidence placement rule:
+
+```text
+05_Evidence/{Owner}/
+```
+
+Required evidence links:
+
+```text
+LinkedRegistry
+LinkedResearch
+LinkedValidation
+LinkedBenchmark
+LinkedReport
+```
+
+Evidence without links is not valid V2 evidence.
+
+---
+
+## 15. Wave 2E｜Archive Policy and First Archive Pilot
+
+Archive policy:
+
+```text
+07_Migration/RGA-MIG-004E.md
+07_Migration/RGA-MIG-004E-R.md
+```
+
+Archive folders:
+
+```text
+99_Archive/Deprecated/
+99_Archive/Superseded/
+99_Archive/Rejected/
+99_Archive/Historical/
+99_Archive/Legacy-Redirects/
+```
+
+First archive pilot:
+
+```text
+99_Archive/Historical/SRA-HIST-001-semi-real-anime-sra-family-candidate.md
+```
+
+Core rule:
+
+```text
+Archive does not mean deletion.
+No deletion without archive.
+```
+
+---
+
+## 16. Active Migration Documents
+
+### Wave 1
 
 ```text
 07_Migration/RGA-MIG-003.md
@@ -288,18 +510,37 @@ error handling
 07_Migration/Legacy-Mapping/RGA-MIG-003R-F1-Wave1-Legacy-Mapping.md
 ```
 
----
-
-## 11. Exclusions Still Active
-
-The following are not yet migrated as full V2 systems:
+### Wave 2
 
 ```text
-PGS full migration
-VPB / VPOS full migration
-Large benchmark migration
+07_Migration/RGA-MIG-004.md
+07_Migration/RGA-MIG-004A.md
+07_Migration/RGA-MIG-004A-R.md
+07_Migration/RGA-MIG-004B.md
+07_Migration/RGA-MIG-004B-R.md
+07_Migration/RGA-MIG-004C.md
+07_Migration/RGA-MIG-004C-R.md
+07_Migration/RGA-MIG-004D.md
+07_Migration/RGA-MIG-004E.md
+07_Migration/RGA-MIG-004E-R.md
+07_Migration/RGA-MIG-004R.md
+07_Migration/Legacy-Mapping/RGA-MIG-004R-F1-Wave2-Legacy-Mapping.md
+```
+
+---
+
+## 17. Exclusions Still Active
+
+The following are not yet fully migrated or completed:
+
+```text
+Large-scale evidence migration
+Actual PGS observer evidence runs
+SRA visual evidence pilot
+Full VPOS operational architecture
+Further benchmark families beyond first SRA pilot
 Client project material
-Unresolved historical candidates
+Unresolved historical candidates not yet archived
 ```
 
 Client material remains protected by:
@@ -310,33 +551,34 @@ Client material remains protected by:
 
 ---
 
-## 12. Recommended Next Step
+## 18. Recommended Next Step
 
 Do not begin uncontrolled bulk migration.
 
 Recommended next item:
 
 ```text
-RGA-MIG-004｜Wave 2 Migration Plan
+RGA-MIG-005｜Wave 3 Migration Plan
 ```
 
-Candidate Wave 2 focus:
+Candidate Wave 3 focus:
 
 ```text
-PGS identity audit
-VPB / VPOS identity audit
-Benchmark migration plan
-Evidence indexing strategy
-Archive policy refinement
+SRA visual evidence pilot
+PGS minimal valid dataset pilot
+VPOS workflow / interface / deployment architecture
+Additional benchmark family migration
+Evidence record pilots beyond PGS
+V2 index maintenance and dashboard planning
 ```
 
 ---
 
-## 13. Master Decision
+## 19. Master Decision
 
 ```text
-RGA-MIG-003R-F2｜V2 Index Update
+RGA-MIG-004R-F2｜V2 Master Index Wave 2 Update
 Status: Freeze
 ```
 
-VCARepository_V2 now has a master index and is ready for Wave 2 planning.
+VCARepository_V2 now has a Wave 2 updated master index and is ready for Wave 3 planning.
