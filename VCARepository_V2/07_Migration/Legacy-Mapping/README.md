@@ -1,0 +1,1 @@
+Legacy mapping folder. Maps V1 source paths to V2 destination paths.
