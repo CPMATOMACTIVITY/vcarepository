@@ -111,6 +111,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/HSD-AUDIT-ROOT-001-original-hsd-definition-audit.md` — Original HSD definition audit. Status: Register.
 - `audits/CONTENT-AUDIT-001-repository-content-layer-audit.md` — Repository content layer audit. Status: Register.
 - `audits/CANON-AUDIT-001-repository-canon-status-reconciliation.md` — Repository canon status reconciliation audit. Status: Register.
+- `audits/CANON-AUDIT-002-graphic-native-canon-scope-audit.md` — Graphic Native canon scope audit. Status: Register.
 
 ### Freeze Reviews
 
@@ -282,7 +283,7 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. CANON-AUDIT-002｜Graphic Native Canon Scope Audit.
+1. Add header note to `vca/canon/graphic-native-canon-v1.md`.
 2. Update `registry/canon.md` with Canon Scope requirement.
 3. HSD-REG-001｜Hair Silence Density System Registry Entry.
 4. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
