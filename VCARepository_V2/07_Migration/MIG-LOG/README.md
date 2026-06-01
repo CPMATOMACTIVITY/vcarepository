@@ -1,0 +1,1 @@
+Migration log folder. Records actual V1 to V2 migration actions.
