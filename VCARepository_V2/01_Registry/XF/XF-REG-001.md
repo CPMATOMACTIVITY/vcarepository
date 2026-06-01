@@ -1,71 +1,53 @@
 ---
 ID: XF-REG-001
-Title: XF Architecture Revision
+Title: XF Architecture Registry Entry
 Owner: XF
 Stage: Registry
+Type: REG
 Status: Freeze
 Version: 1.0
 Created: 2026-06-01
 LastUpdated: 2026-06-01
+Definition: XF-DEF-001
+Boundary: XF-BND-001
+Usage: XF-USE-001
 Related:
-  - RGA-MIG-001B
-  - VCA-DOC-UPDATE-01
+ - XF-DEF-001
+ - XF-BND-001
+ - XF-USE-001
+ - XF-VAL-001
+ - XF-EVD-001
 SourcePath: research/VCA/XF/VCA-DOC-UPDATE-01-XF-Architecture-Revision.md
-Notes: First Knowledge Unit Migration into VCARepository_V2. Migrated as registry entry without deleting the V1 source.
+Notes: Refactored from fat registry into V2 Registry Container Architecture.
 ---
 
-# XF-REG-001｜XF Architecture Revision
+# XF-REG-001｜XF Architecture Registry Entry
 
-## Status
+## Registry Identity
 
-Freeze
+XF = Visual Organization Layer.
 
-## Definition
+## Linked Definition
 
-XF = Visual Organization Layer
+XF-DEF-001
 
-XF is not defined as a Detail Reduction Layer.
+## Linked Boundary
 
-## Primary Functions
+XF-BND-001
 
-- Restore Shape Hierarchy
-- Reduce High Frequency Competition
-- Improve Visual Readability
-- Improve Visual Priority Order
+## Linked Usage Matrix
 
-## VCA Layer Architecture
+XF-USE-001
 
-Visual Output:
+## Registry Scope
 
-- HSD = Detail Density
-- BSD = Detail Scale
-- XF = Visual Organization
-- Hair Mass = Hair Grouping
-- Fabric Shape = Surface Simplification
+XF records the official identity of the Visual Organization Layer.
 
-## XF Usage Matrix
-
-Working model:
-
-- XF0 = Native
-- XF3 = Cleanup
-- XF5 = Production
-- XF7 = Hero Poster
-- XF14 = Art Direction / Brand Poster
-
-Status: Freeze, working model.
-
-## Candidate Theories
-
-The following remain research candidates and must not be treated as official definitions until future validation:
-
-- XF = Attention Hierarchy Layer
-- XF = Information Compression Layer
-- XF = Art Direction Compression Layer
+Definitions, boundaries, usage levels, validations, and evidence should reference this registry entry rather than redefining XF independently.
 
 ## Migration Note
 
-This file is the first migrated knowledge unit in VCARepository_V2.
+This file was originally migrated from V1 as a fat registry record and has been refactored into a registry container model.
 
 V1 source remains available at:
 
