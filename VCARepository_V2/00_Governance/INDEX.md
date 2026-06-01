@@ -4,7 +4,7 @@ Title: Repository V2 Governance Index
 Owner: Governance
 Stage: Governance
 Status: In Progress
-Version: 0.1
+Version: 0.2
 Created: 2026-06-01
 LastUpdated: 2026-06-01
 Related:
@@ -15,7 +15,8 @@ Related:
   - RGA-005
   - RGA-006
   - RGA-007
-Notes: V2 skeleton governance entry point.
+  - RGA-008
+Notes: V2 skeleton governance entry point. Updated after Registry Container Architecture freeze.
 ---
 
 # Repository V2 Governance Index
@@ -31,7 +32,8 @@ This folder stores the Repository Governance Foundation records for VCARepositor
 - RGA-005｜Repository Taxonomy Architecture
 - RGA-006｜Repository V2 Migration Plan
 - RGA-007｜Repository Document Metadata Standard
+- RGA-008｜Registry Container Architecture
 
 ## Principle
 
-V2 uses lifecycle-based placement, owner-based metadata, and reference-based knowledge relationships.
+V2 uses lifecycle-based placement, owner-based metadata, reference-based knowledge relationships, and registry container architecture.
