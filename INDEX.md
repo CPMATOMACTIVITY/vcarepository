@@ -104,6 +104,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/FS-AUDIT-001-repository-structure-and-naming-audit.md` — Repository structure and naming audit. Status: Register.
 - `audits/FS-MAP-001-legacy-to-canonical-folder-map.md` — Legacy to canonical folder map. Status: Register.
 - `audits/FS-AUDIT-002-governance-folder-consolidation-audit.md` — Governance folder consolidation audit. Status: Register.
+- `audits/FS-ALIAS-001-legacy-path-alias-policy.md` — Legacy path alias policy. Status: Register.
 
 ### Freeze Reviews
 
@@ -275,11 +276,10 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. FS-ALIAS-001｜Legacy Path Alias Policy.
-2. GOV-LIFE-001｜Repository Lifecycle Governance Consolidation.
-3. GOV-NGS-001｜Namespace Governance Consolidation.
-4. HSD-AUDIT-ROOT-001｜Original HSD Definition Audit.
-5. Update README to reference repository governance freeze rules and transitional folder status.
-6. Add visual examples / benchmark references for SRA Family.
-7. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
-8. Google Sheets sync remains paused until write stability improves.
+1. GOV-LIFE-001｜Repository Lifecycle Governance Consolidation.
+2. GOV-NGS-001｜Namespace Governance Consolidation.
+3. HSD-AUDIT-ROOT-001｜Original HSD Definition Audit.
+4. Update README to reference repository governance freeze rules and transitional folder status.
+5. Add visual examples / benchmark references for SRA Family.
+6. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
+7. Google Sheets sync remains paused until write stability improves.
