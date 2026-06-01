@@ -39,7 +39,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/vcavs-package-registry-v0.1.md` — VCAVS Package Registry v0.1. Status: FREEZE baseline / not Canon.
 - `registry/style-research.md` — Style Research Registry. Includes SRA Family. Status: Register / not Freeze.
 - `registry/research-hypothesis.md` — PGS research hypotheses. Includes AI-feeling, Observer Swap, Internal Field Separation, and Heartbeat Case. Status: Register / not Freeze.
-- `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze. Includes RT-PD-01, RT-LS-01, RT-SH-01.
+- `registry/runtime-registry.md` — Runtime registry. Status: Register / not Freeze. Includes RT-PD-01, RT-LS-01.
 - `registry/anchor-registry.md` — Anchor / Lock registry. Status: Register / not Freeze. Includes Facial DNA Anchor.
 - `registry/character-registry.md` — Character Registry framework. Status: Register / not Freeze. Includes CHAR-ALICE-001 as Register / not Freeze.
 - `registry/core-production-knowledge.md` — Core Production Knowledge Registry. Includes frozen Fish Scale, Detail Hierarchy, Commercial Delivery, plus HSD, HF, Character Lock, Latent Pollution, and Replacement Workflow records.
@@ -110,6 +110,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/FS-ALIAS-001-legacy-path-alias-policy.md` — Legacy path alias policy. Status: Register.
 - `audits/HSD-AUDIT-ROOT-001-original-hsd-definition-audit.md` — Original HSD definition audit. Status: Register.
 - `audits/CONTENT-AUDIT-001-repository-content-layer-audit.md` — Repository content layer audit. Status: Register.
+- `audits/CANON-AUDIT-001-repository-canon-status-reconciliation.md` — Repository canon status reconciliation audit. Status: Register.
 
 ### Freeze Reviews
 
@@ -129,7 +130,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `tests/prompts/2026-05-31-lp04-controlled-face-diversity-generation-prompts.md` — LP-04 generation prompt set.
 - `tests/runs/2026-05-31-lp03a-texture-dna-carryover-run01.md` — LP-03A texture DNA carryover baseline.
 - `tests/runs/2026-05-31-lp03b-model-bias-texture-run01.md` — LP-03B model bias texture baseline.
-- `tests/runs/2026-05-31-lp03c-hf-texture-collapse-run01.md` — LP-03C HF texture collapse baseline.
+- `tests/runs/2026-05-31-lp03c-hf-texture-collapse-run01.md` — HF texture collapse baseline.
 
 ### Root Cause Audits
 
@@ -281,10 +282,10 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. CANON-AUDIT-001｜Repository Canon Status Reconciliation.
-2. HSD-REG-001｜Hair Silence Density System Registry Entry.
-3. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
-4. Decide final name for Hero Shape phenomenon: HSC vs VSH vs HSL/VHL.
+1. CANON-AUDIT-002｜Graphic Native Canon Scope Audit.
+2. Update `registry/canon.md` with Canon Scope requirement.
+3. HSD-REG-001｜Hair Silence Density System Registry Entry.
+4. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
 5. Update README to reference repository governance freeze rules and transitional folder status.
 6. Add visual examples / benchmark references for SRA Family.
 7. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
