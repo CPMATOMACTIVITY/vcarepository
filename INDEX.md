@@ -46,6 +46,17 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `registry/validation-protocols.md` — Validation Protocols Registry. Includes frozen VCA Test Case Protocol, ICG, and SCC.
 - `registry/control-layers/HSD-REG-001-hair-silence-density-system-registry-entry.md` — HSD / Hair Silence Density System control-layer registry entry. Status: Register; source module Status: Freeze.
 
+### Benchmarks
+
+- `04_Benchmarks/SRA/INDEX.md` — canonical SRA benchmark index. Status: Register.
+- `04_Benchmarks/SRA/SRA-BM-01-seaside-golden-hour.md` — SRA base benchmark candidate.
+- `04_Benchmarks/SRA/SRA-BM-CAND-002A-cinema-beach-walk-hair-shape-priority.md` — SRA beach walk / Hair Shape Priority benchmark candidate.
+- `04_Benchmarks/SRA/SRA-PG-01-premium-graphic-recovery.md` — SRA-PG Premium Graphic Recovery benchmark candidate.
+- `04_Benchmarks/SRA/SRA-PG-02-daylight-shape-recovery.md` — SRA-PG Daylight Shape Recovery benchmark candidate.
+- `04_Benchmarks/SRA/SRA-PG-02R2-shape-dominance-overshoot.md` — SRA-PG Shape Dominance Overshoot observation benchmark.
+
+Legacy benchmark paths retained as redirect stubs under `benchmarks/` and `SRA/benchmarks/` per `audits/FS-MIG-001-benchmark-folder-consolidation.md`.
+
 ### RFCs
 
 - `rfcs/RFC-20260531-vpb-definition.md` — VPB Definition RFC. Status: Candidate; audited to Register.
@@ -109,6 +120,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/FS-MAP-001-legacy-to-canonical-folder-map.md` — Legacy to canonical folder map. Status: Register.
 - `audits/FS-AUDIT-002-governance-folder-consolidation-audit.md` — Governance folder consolidation audit. Status: Register.
 - `audits/FS-ALIAS-001-legacy-path-alias-policy.md` — Legacy path alias policy. Status: Register.
+- `audits/FS-MIG-001-benchmark-folder-consolidation.md` — SRA benchmark folder consolidation migration record. Status: Register.
 - `audits/HSD-AUDIT-ROOT-001-original-hsd-definition-audit.md` — Original HSD definition audit. Status: Register.
 - `audits/CONTENT-AUDIT-001-repository-content-layer-audit.md` — Repository content layer audit. Status: Register.
 - `audits/CANON-AUDIT-001-repository-canon-status-reconciliation.md` — Repository canon status reconciliation audit. Status: Register.
@@ -289,10 +301,11 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. Add correction note to `research/VCA/XF/XF-Validation-Arc2.md` for HSD meaning.
-2. Consider CONTROL-REG-001｜Control Layer Registry.
-3. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
-4. Update README to reference repository governance freeze rules and transitional folder status.
-5. Add visual examples / benchmark references for SRA Family.
-6. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
-7. Google Sheets sync remains paused until write stability improves.
+1. Review SRA benchmark migration pilot and verify redirects.
+2. Add correction note to `research/VCA/XF/XF-Validation-Arc2.md` for HSD meaning.
+3. Consider CONTROL-REG-001｜Control Layer Registry.
+4. CONTENT-AUDIT-002｜Theory and Research Layer Audit.
+5. Update README to reference repository governance freeze rules and transitional folder status.
+6. Add visual examples / benchmark references for SRA Family.
+7. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
+8. Google Sheets sync remains paused until write stability improves.
