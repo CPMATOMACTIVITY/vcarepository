@@ -3,54 +3,53 @@ ID: HSD-REG-001
 Title: Hair Silence Density System Registry Entry
 Owner: HSD
 Stage: Registry
+Type: REG
 Status: Register
 Version: 1.0
 Created: 2026-06-01
 LastUpdated: 2026-06-01
+Definition: HSD-DEF-001
+Boundary: HSD-BND-001
+Usage: HSD-USE-001
 Related:
+ - HSD-DEF-001
+ - HSD-BND-001
+ - HSD-USE-001
  - XF-REG-001
 SourcePath: registry/control-layers/HSD-REG-001-hair-silence-density-system-registry-entry.md
+Notes: Refactored from fat registry into V2 Registry Container Architecture.
 ---
 
-# HSD-REG-001
+# HSD-REG-001｜Hair Silence Density System Registry Entry
 
-Canonical Name:
+## Registry Identity
 
 VCA-HSD | Hair Silence Density System
 
-Definition:
+## Linked Definition
 
-HSD is a hair-specific density, silence and focal-obedience control layer.
+HSD-DEF-001
 
-Core Question:
+## Linked Boundary
 
-Does the hair obey the focal hierarchy?
+HSD-BND-001
 
-Controls:
+## Linked Usage Guidance
 
-- hair noise
-- strand entropy
-- hair-to-focal obedience
-- multi-pass hair drift
-- recursive AI strand amplification
+HSD-USE-001
 
-Does not control:
+## Registry Scope
 
-- global hierarchy
-- poster composition
-- typography
-- all surface simplification
+HSD records the official identity of the Hair Silence Density control layer.
 
-Level Reference:
+Definitions, boundaries, usage levels, validations, and evidence should reference this registry entry rather than redefining HSD independently.
 
-HSD0 to HSD5
+## Migration Note
 
-Production Guidance:
+This file was originally migrated from V1 as a fat registry record and has been refactored into a registry container model.
 
-HSD2 = production-safe baseline
-HSD3 = artistic sweet point
-HSD5 = entropy compression mode
+V1 source remains available at:
 
-Migration Note:
-
-Migrated from V1 registry as second pilot knowledge unit.
+```text
+registry/control-layers/HSD-REG-001-hair-silence-density-system-registry-entry.md
+```
