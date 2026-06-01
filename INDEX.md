@@ -1,7 +1,7 @@
 # VCA Repository Index
 
 Status: Working Index
-Date: 2026-05-31
+Date: 2026-06-01
 Repository: CPMATOMACTIVITY/vcarepository
 
 ## Purpose
@@ -28,6 +28,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `governance/google-sheets-sync-plan.md` — Google Sheets sync plan. Status: Register / not Freeze.
 - `governance/github-sheets-source-of-truth.md` — GitHub / Google Sheets source-of-truth rule. Status: Register / not Freeze.
 - `governance/archive-policy.md` — archive and inactive-record handling. Status: Register / not Freeze.
+- `governance/repository-structure-and-naming-governance.md` — repository folder structure, naming hierarchy, INDEX-first rule, terminology collision governance, phenomenon/naming separation, and historical registry protection. Status: FREEZE.
 
 ### Registry
 
@@ -175,6 +176,15 @@ Frozen baseline packages:
 - METHOD-00001｜Independent Comparative Generation
 - GUARD-00001｜Shared Composition Collapse Prevention
 
+### Repository Governance Freeze
+
+- GOV-FS-001｜Repository Folder Structure Governance
+- GOV-FS-002｜File Naming Hierarchy
+- GOV-FS-003｜INDEX First Principle
+- GOV-TERM-001｜Terminology Collision Governance
+- GOV-TERM-002｜Phenomenon ≠ Naming
+- GOV-REG-004｜Historical Registry Protection
+
 ## Register-Level Records
 
 - VCA system definition baseline
@@ -252,8 +262,18 @@ Batch operations are allowed only when each item keeps its own ID, status, RFC, 
 
 Freeze Review must use `templates/freeze-review-template.md` and must remain item-by-item.
 
+INDEX.md is the Single Source of Truth. Any item not tracked in INDEX.md is Untracked and cannot be treated as Registry, Freeze, or Canon content.
+
+Before creating any new Registry item, review existing Registry, Runtime, Definitions, and Abbreviations.
+
+If a new concept may conflict with an existing term, abbreviation, runtime, registry item, or governance entry, complete a Root Definition Audit before Register, Freeze, or Canon consideration.
+
+Observed phenomenon does not automatically validate terminology. Phenomenon Validation and Naming Validation are separate processes.
+
 ## Next Recommended Work
 
-1. Add visual examples / benchmark references for SRA Family.
-2. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
-3. Google Sheets sync remains paused until write stability improves.
+1. AUDIT-FS-001｜Repository Structure & Naming Audit.
+2. AUDIT-HSD-ROOT-001｜Original HSD Definition Audit.
+3. Add visual examples / benchmark references for SRA Family.
+4. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
+5. Google Sheets sync remains paused until write stability improves.
