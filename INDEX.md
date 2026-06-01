@@ -102,6 +102,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/AUDIT-ANCHOR-001-facial-dna-anchor-audit.md` — Facial DNA Anchor concept audit.
 - `audits/2026-05-31-facial-dna-anchor-rfc-audit.md` — Facial DNA Anchor RFC audit.
 - `audits/FS-AUDIT-001-repository-structure-and-naming-audit.md` — Repository structure and naming audit. Status: Register.
+- `audits/FS-MAP-001-legacy-to-canonical-folder-map.md` — Legacy to canonical folder map. Status: Register.
 
 ### Freeze Reviews
 
@@ -273,7 +274,7 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. FS-MAP-001｜Legacy to Canonical Folder Map.
+1. FS-AUDIT-002｜Governance Folder Consolidation Audit.
 2. HSD-AUDIT-ROOT-001｜Original HSD Definition Audit.
 3. Update README to reference repository governance freeze rules and transitional folder status.
 4. Add visual examples / benchmark references for SRA Family.
