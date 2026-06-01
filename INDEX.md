@@ -107,6 +107,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/FS-MAP-001-legacy-to-canonical-folder-map.md` — Legacy to canonical folder map. Status: Register.
 - `audits/FS-AUDIT-002-governance-folder-consolidation-audit.md` — Governance folder consolidation audit. Status: Register.
 - `audits/FS-ALIAS-001-legacy-path-alias-policy.md` — Legacy path alias policy. Status: Register.
+- `audits/HSD-AUDIT-ROOT-001-original-hsd-definition-audit.md` — Original HSD definition audit. Status: Register.
 
 ### Freeze Reviews
 
@@ -278,10 +279,11 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. HSD-AUDIT-ROOT-001｜Original HSD Definition Audit.
-2. CONTENT-AUDIT-001｜Repository Content Layer Audit.
-3. GOV-NGS-002｜Prefix Registry and Alias Table.
-4. Update README to reference repository governance freeze rules and transitional folder status.
-5. Add visual examples / benchmark references for SRA Family.
-6. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
-7. Google Sheets sync remains paused until write stability improves.
+1. CONTENT-AUDIT-001｜Repository Content Layer Audit.
+2. GOV-NGS-002｜Prefix Registry and Alias Table.
+3. Consider HSD-REG-001｜Hair Silence Density System Registry Entry.
+4. Add correction note to `research/VCA/XF/XF-Validation-Arc2.md` if approved.
+5. Update README to reference repository governance freeze rules and transitional folder status.
+6. Add visual examples / benchmark references for SRA Family.
+7. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
+8. Google Sheets sync remains paused until write stability improves.
