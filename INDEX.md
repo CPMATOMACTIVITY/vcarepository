@@ -101,6 +101,7 @@ This index provides a navigation layer for the current VCA Repository. GitHub is
 - `audits/AUDIT-ALICE-REPO-001-alice-repository-coverage-audit.md` — Alice repository coverage audit.
 - `audits/AUDIT-ANCHOR-001-facial-dna-anchor-audit.md` — Facial DNA Anchor concept audit.
 - `audits/2026-05-31-facial-dna-anchor-rfc-audit.md` — Facial DNA Anchor RFC audit.
+- `audits/FS-AUDIT-001-repository-structure-and-naming-audit.md` — Repository structure and naming audit. Status: Register.
 
 ### Freeze Reviews
 
@@ -272,8 +273,9 @@ Observed phenomenon does not automatically validate terminology. Phenomenon Vali
 
 ## Next Recommended Work
 
-1. AUDIT-FS-001｜Repository Structure & Naming Audit.
-2. AUDIT-HSD-ROOT-001｜Original HSD Definition Audit.
-3. Add visual examples / benchmark references for SRA Family.
-4. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
-5. Google Sheets sync remains paused until write stability improves.
+1. FS-MAP-001｜Legacy to Canonical Folder Map.
+2. HSD-AUDIT-ROOT-001｜Original HSD Definition Audit.
+3. Update README to reference repository governance freeze rules and transitional folder status.
+4. Add visual examples / benchmark references for SRA Family.
+5. Decide whether Alice needs `ANCHOR-ALICE-FACE-001` after LP-04 visual evidence.
+6. Google Sheets sync remains paused until write stability improves.
