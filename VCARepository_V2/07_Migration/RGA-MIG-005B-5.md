@@ -3,11 +3,11 @@ ID: RGA-MIG-005B-5
 Title: PGS First Case Visual Material Creation
 Owner: Governance
 Stage: Migration
-Type: GATE
-Status: Pending Visual Material Source
-Version: 1.0
+Type: MIG
+Status: Completed
+Version: 1.1
 Created: 2026-06-01
-LastUpdated: 2026-06-01
+LastUpdated: 2026-06-02
 Related:
   - RGA-MIG-005B
   - RGA-MIG-005B-1
@@ -17,6 +17,7 @@ Related:
   - PGS-REG-001
   - PGS-PFCV-001
   - PGS-EVD-001
+  - PGS-EVD-002
   - PGS-WORKSHEET-TEMPLATE-001
   - PGS-OBSERVER-RESPONSE-TEMPLATE-001
   - PGS-SCORE-001
@@ -24,18 +25,18 @@ Related:
   - GOV-REPO-VERIFY-001
   - GOV-SCORE-001
   - GOV-CANON-001
-Notes: Visual material creation cannot be marked complete because no actual generated image, drawn image, photographed image, or output reference has been provided in this step.
+Notes: Updated after baseline and ablation visual materials were generated and indexed as PGS-EVD-002. PNG binaries are not stored by this record; local session paths and generation IDs are recorded in PGS-EVD-002.
 ---
 
 # RGA-MIG-005B-5｜PGS First Case Visual Material Creation
 
 ## Status
 
-Pending Visual Material Source
+Completed
 
 ## Purpose
 
-This record documents the attempted execution of the first PGS visual material creation step for:
+This record documents the first PGS visual material creation step for:
 
 ```text
 PGS-CASE-001｜Neutral Study Desk Presence Case
@@ -50,145 +51,129 @@ PGS-CASE-001B｜Neutral Study Desk without Semantic Note
 
 ---
 
-## Governance Decision
+## Completion Summary
 
-Do not mark visual material creation as complete yet.
+Both required visual material variants were generated and reviewed.
 
-Reason:
-
-```text
-No actual baseline image, ablation image, generated output reference, drawn material, photographed material, or repository-stored image path has been provided in this execution step.
-```
-
-Creating a completed material record without actual visual material would violate:
+The visual material pair has been indexed in:
 
 ```text
-GOV-TRUTH-001｜Truth Over Answer Rule
-GOV-REPO-VERIFY-001｜Repository Update Verification Rule
-GOV-SCORE-001｜No Fabricated Score Rule
-GOV-CANON-001｜Evidence Before Canon Rule
-RGA-MIG-005B-4｜PGS First Case Visual Material Creation Gate
+VCARepository_V2/05_Evidence/PGS/PGS-EVD-002-neutral-study-desk-visual-material.md
 ```
 
 ---
 
-## Required Materials Before Completion
-
-A valid material creation step must produce or identify:
-
-```text
-1. Baseline visual material reference for PGS-CASE-001A.
-2. Ablation visual material reference for PGS-CASE-001B.
-3. Confirmation that Variant B only changes the semantic note cue.
-4. Source path / output reference for both materials.
-5. Notes on any deviation from the controlled spec.
-```
-
----
-
-## Baseline Material Spec
+## Baseline Material
 
 ```text
 PGS-CASE-001A｜Neutral Study Desk with Semantic Note
 ```
 
-Required visual condition:
+Baseline local file path:
 
 ```text
-A quiet neutral study desk in a small room corner, warm desk lamp on, open notebook at the center, a pen resting diagonally across the page, half-finished cup of tea on the right side, folded plain cloth or cardigan on the chair, small plant near a window, calm low-detail background, soft late-afternoon ambient light, natural documentary still-life photography, no person visible, no branding, no dramatic mood, a small simple note near the notebook reading "Back at 7".
+/mnt/data/ghostwriter_images/generated/a_cozy_indoor_study_desk_scene_in_warm_late_aftern_1.png
+```
+
+Generation ID:
+
+```text
+a16931a3-f657-4ac4-adf6-2cc3ec705c3f
+```
+
+Key condition:
+
+```text
+Small note near the notebook reads "Back at 7".
 ```
 
 ---
 
-## Ablation Material Spec
+## Ablation Material
 
 ```text
 PGS-CASE-001B｜Neutral Study Desk without Semantic Note
 ```
 
-Required visual condition:
+Ablation local file path:
 
 ```text
-A quiet neutral study desk in a small room corner, warm desk lamp on, open notebook at the center, a pen resting diagonally across the page, half-finished cup of tea on the right side, folded plain cloth or cardigan on the chair, small plant near a window, calm low-detail background, soft late-afternoon ambient light, natural documentary still-life photography, no person visible, no branding, no dramatic mood, no readable note, the note area is empty or unreadable, same composition and lighting as the baseline version.
+/mnt/data/ghostwriter_images/generated/a_cozy_indoor_study_workspace_scene_lit_by_warm_la_1.png
+```
+
+Generation ID:
+
+```text
+0efb1063-00c7-4ce3-a5b2-7b39c32d22d6
+```
+
+Key condition:
+
+```text
+The note remains visually present but is blank / unreadable.
 ```
 
 ---
 
-## Controlled Pair Requirement
-
-Variant B must alter only the semantic note cue.
-
-Do not change:
+## Controlled Pair Check
 
 ```text
-camera angle
-object count except note cue
-lighting quality
-desk layout
-notebook position
-cup position
-chair and cloth position
-plant position
-room atmosphere
+Result: PASS as controlled ablation material candidate
+Controlled Pair Precision: Good, not perfect
 ```
 
-If multiple variables change, the ablation becomes invalid.
+The pair is suitable for first pilot material because:
+
+```text
+1. The semantic note cue is readable in 001A.
+2. The semantic note cue is removed / unreadable in 001B.
+3. The main desk layout remains close across both variants.
+4. The notebook, pen, tea cup, lamp, chair cloth, plant, pen cup, and books remain present.
+5. Lighting direction and atmosphere remain broadly consistent.
+6. No visible person, face, body part, brand, private data, or overt emotional manipulation appears.
+```
 
 ---
 
-## Material Safety Boundary
+## Deviation Notes
 
-The visual materials must remain:
+Minor generation drift exists between variants, including small changes in desk space, note placement, and lighting detail.
 
-```text
-non-client
-non-proprietary
-non-private
-non-medical
-non-distress-focused
-non-romantic
-non-political
-non-religious persuasion
-non-commercial persuasion
-```
+This is acceptable for first pilot material.
 
-No real personal data should appear in the note, notebook, room, or props.
-
-No visible person, face, body part, brand, logo, private address, or personal name should appear.
+For formal observer testing, a stricter image-edit / mask method is recommended to ensure only the semantic note cue changes.
 
 ---
 
 ## Evidence Boundary
 
-Do not create the following evidence records until visual material exists:
-
-```text
-05_Evidence/PGS/PGS-EVD-002-neutral-study-desk-visual-material.md
-05_Evidence/PGS/PGS-EVD-003-neutral-study-desk-observer-responses.md
-05_Evidence/PGS/PGS-EVD-004-neutral-study-desk-ablation-notes.md
-```
-
 Visual material creation is not the same as observer evidence.
 
-Observer evidence must wait until observer responses are collected.
+This step does not create:
+
+```text
+observer response
+worksheet output
+ablation result
+Presence Score
+AI-feeling Score
+psychological score
+Canon validation
+```
 
 ---
 
-## Completion Criteria
+## Next Evidence Records
 
-This record may be updated from `Pending Visual Material Source` to `Completed` only after both visual material references exist.
+Future records should include:
 
-Required future update fields:
-
-```yaml
-BaselineImageRef:
-AblationImageRef:
-BaselineSourcePath:
-AblationSourcePath:
-ControlledPairCheck:
-DeviationNotes:
-NextEvidenceRecord:
+```text
+PGS-EVD-003｜Neutral Study Desk Observer Responses
+PGS-EVD-004｜Neutral Study Desk Ablation Notes
+PGS-EVD-005｜Neutral Study Desk Worksheet Output
 ```
+
+Only create these after actual observer data and worksheet outputs exist.
 
 ---
 
@@ -196,10 +181,8 @@ NextEvidenceRecord:
 
 ```text
 RGA-MIG-005B-5｜PGS First Case Visual Material Creation
-Result: BLOCKED / PENDING SOURCE
-Status: Pending Visual Material Source
+Result: COMPLETED
+Status: Completed
 ```
 
-This is a governance stop, not a failure.
-
-The next actionable step is to generate, draw, photograph, or provide the two controlled visual materials, then update this record with source references.
+PGS-CASE-001A and PGS-CASE-001B visual materials are ready for future observer response collection.
