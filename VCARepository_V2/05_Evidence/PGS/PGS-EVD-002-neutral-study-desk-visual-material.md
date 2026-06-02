@@ -5,15 +5,19 @@ Owner: PGS
 Stage: Evidence
 Type: VisualMaterial
 Status: Register
-Version: 1.0
+Version: 1.1
 Created: 2026-06-02
 LastUpdated: 2026-06-02
 SourceConversation: VCA 工作區 0601 / RGA-MIG-005B PGS first case visual material creation
 SourceFile:
   - /mnt/data/ghostwriter_images/generated/a_cozy_indoor_study_desk_scene_in_warm_late_aftern_1.png
   - /mnt/data/ghostwriter_images/generated/a_cozy_indoor_study_workspace_scene_lit_by_warm_la_1.png
+RepositoryAsset:
+  - VCARepository_V2/05_Evidence/PGS/file_00000000c5f472098c2ace234e80c918.png
+  - VCARepository_V2/05_Evidence/PGS/file_00000000fed47209806728945bf12427.png
 SourcePath:
-  - ChatGPT generated visual material, local session path only
+  - ChatGPT generated visual material
+  - Repository uploaded image assets
 LinkedRegistry:
   - PGS-REG-001
 LinkedResearch:
@@ -27,11 +31,11 @@ LinkedBenchmark:
 LinkedReport:
   - RGA-MIG-005B-5
 EvidenceType: VisualMaterialPair
-Summary: Baseline and ablation visual materials for PGS-CASE-001 Neutral Study Desk Presence Case were generated and reviewed as a controlled pair.
-UncertaintyNotes: Visual pair is suitable for pilot material, but not yet formal observer-test evidence. Binary PNG files are not stored in repository by this record.
+Summary: Baseline and ablation visual materials for PGS-CASE-001 Neutral Study Desk Presence Case were generated, uploaded to the PGS evidence folder, and reviewed as a controlled pair.
+UncertaintyNotes: Visual pair is suitable for pilot material, but not yet formal observer-test evidence.
 Limitations: No observer responses, worksheet output, ablation-result data, delayed recall, or validated scoring exists yet. Controlled pair is good but not pixel-perfect.
 NextValidation: Create observer response protocol run using PGS-WORKSHEET-TEMPLATE-001 and PGS-OBSERVER-RESPONSE-TEMPLATE-001.
-Notes: This record indexes generated visual material and controlled-pair review only. It does not claim Presence scoring or Canon validation.
+Notes: This record indexes generated visual material, repository image assets, and controlled-pair review only. It does not claim Presence scoring or Canon validation.
 ---
 
 # PGS-EVD-002｜Neutral Study Desk Visual Material
@@ -50,7 +54,35 @@ PGS-CASE-001｜Neutral Study Desk Presence Case
 
 The pair is intended for future PGS observer reconstruction testing.
 
-This record stores the visual material metadata and controlled-pair review result. It does not store observer responses or validation results.
+This record stores the visual material metadata, repository asset references, and controlled-pair review result. It does not store observer responses or validation results.
+
+---
+
+## Repository Image Assets
+
+### PGS-CASE-001A｜Baseline Asset
+
+```text
+VCARepository_V2/05_Evidence/PGS/file_00000000c5f472098c2ace234e80c918.png
+```
+
+Repository SHA:
+
+```text
+e69c9d24d59f051a8d49462533b78e97af97b7ab
+```
+
+### PGS-CASE-001B｜Ablation Asset
+
+```text
+VCARepository_V2/05_Evidence/PGS/file_00000000fed47209806728945bf12427.png
+```
+
+Repository SHA:
+
+```text
+b26d9fd400ac07042ba7d870fd110cbffcbf1445
+```
 
 ---
 
@@ -171,6 +203,7 @@ This record is:
 
 ```text
 visual material evidence index
+repository image asset reference
 controlled-pair material review
 pre-observer-test preparation record
 ```
@@ -197,4 +230,4 @@ Result: PASS
 Status: Register
 ```
 
-The baseline and ablation visual materials are ready for future observer response collection.
+The baseline and ablation visual materials are uploaded and ready for future observer response collection.
